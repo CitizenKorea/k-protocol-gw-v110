@@ -1,0 +1,128 @@
+[
+  {
+    "event": "GW170817",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "n_detectors": 3,
+    "source_class": "BNS",
+    "blind_glitch_gates": [
+      {
+        "detector": "L1",
+        "peak_whitened_sigma": 194.54,
+        "glitch_gps": 1187008881.3818
+      }
+    ],
+    "mc_det_msun": 1.1976,
+    "eta": 0.247,
+    "chi_eff": 0.0,
+    "reference_gps": null,
+    "legacy_768grid_of_date": {
+      "ra_deg": 194.93,
+      "dec_deg": -18.45,
+      "coherent_snr": 27.0254,
+      "dl_ligo_p50_mpc": 45.1
+    },
+    "continuous_plane_wave_flat_j2000": {
+      "coherent_snr": 27.207,
+      "null_stream_snr2": 0.3297,
+      "ra_j2000_deg": 195.5817,
+      "dec_j2000_deg": -21.4338,
+      "geocenter_gps": 1187008882.429902,
+      "dl_ml_mpc": 18.56,
+      "delays_vs_ref_ms": {
+        "H1-L1": 3.4074,
+        "L1-L1": 0.0,
+        "V1-L1": -22.1583
+      },
+      "fisher_area90_deg2": 8.13,
+      "runtime_sec": 0.918
+    },
+    "continuous_plane_wave_sg_j2000": {
+      "coherent_snr": 27.2064,
+      "null_stream_snr2": 0.3593,
+      "ra_j2000_deg": 195.4276,
+      "dec_j2000_deg": -21.4294,
+      "geocenter_gps": 1187008882.429918,
+      "dl_ml_mpc": 18.53,
+      "delays_vs_ref_ms": {
+        "H1-L1": 3.4078,
+        "L1-L1": 0.0,
+        "V1-L1": -22.1639
+      },
+      "fisher_area90_deg2": 8.08,
+      "runtime_sec": 0.908
+    },
+    "geodetic_sg_sky_shift_deg": 0.1435,
+    "benchmark_comparison": {
+      "reference_label": "Optical Host NGC 4993 / AT 2017gfo (J2000)",
+      "true_ra_j2000_deg": 197.450354,
+      "true_dec_j2000_deg": -23.381483,
+      "err_legacy_768grid_deg": 5.464,
+      "err_continuous_flat_deg": 2.603,
+      "err_continuous_sg_deg": 2.703
+    }
+  },
+  {
+    "event": "GW190814",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "n_detectors": 3,
+    "source_class": "BBH_NSBH",
+    "blind_glitch_gates": [],
+    "mc_det_msun": 6.44095,
+    "eta": 0.095,
+    "chi_eff": -0.05,
+    "reference_gps": null,
+    "legacy_768grid_of_date": {
+      "ra_deg": 8.84,
+      "dec_deg": -26.86,
+      "coherent_snr": 22.227,
+      "dl_ligo_p50_mpc": 386.3
+    },
+    "continuous_plane_wave_flat_j2000": {
+      "coherent_snr": 22.3735,
+      "null_stream_snr2": 2.9852,
+      "ra_j2000_deg": 10.8493,
+      "dec_j2000_deg": -26.8015,
+      "geocenter_gps": 1249852256.994737,
+      "dl_ml_mpc": 188.77,
+      "delays_vs_ref_ms": {
+        "H1-L1": -2.9359,
+        "L1-L1": 0.0,
+        "V1-L1": -17.059
+      },
+      "fisher_area90_deg2": 10.99,
+      "runtime_sec": 0.782
+    },
+    "continuous_plane_wave_sg_j2000": {
+      "coherent_snr": 22.3734,
+      "null_stream_snr2": 3.0047,
+      "ra_j2000_deg": 10.8267,
+      "dec_j2000_deg": -27.0572,
+      "geocenter_gps": 1249852256.994701,
+      "dl_ml_mpc": 169.66,
+      "delays_vs_ref_ms": {
+        "H1-L1": -2.9333,
+        "L1-L1": 0.0,
+        "V1-L1": -17.0341
+      },
+      "fisher_area90_deg2": 10.45,
+      "runtime_sec": 0.75
+    },
+    "geodetic_sg_sky_shift_deg": 0.2565,
+    "benchmark_comparison": {
+      "reference_label": "LVK GWTC-2.1 Official Skymap Peak (J2000)",
+      "true_ra_j2000_deg": 12.65625,
+      "true_dec_j2000_deg": -25.2826,
+      "err_legacy_768grid_deg": 3.773,
+      "err_continuous_flat_deg": 2.223,
+      "err_continuous_sg_deg": 2.418
+    }
+  }
+]

@@ -1,0 +1,3 @@
+event,detectors,n_det,class,mc_det_msun,eta,legacy_snr,cont_flat_snr,legacy_ra_ofdate,legacy_dec_ofdate,cont_flat_ra_j2000,cont_flat_dec_j2000,cont_sg_ra_j2000,cont_sg_dec_j2000,sg_shift_deg,fisher_area90_deg2,err_legacy_deg,err_cont_flat_deg,err_cont_sg_deg
+GW170817,H1+L1+V1,3,BNS,1.1976,0.247,27.0254,27.207,194.93,-18.45,195.5817,-21.4338,195.4276,-21.4294,0.1435,8.13,5.464,2.603,2.703
+GW190814,H1+L1+V1,3,BBH_NSBH,6.44095,0.095,22.227,22.3735,8.84,-26.86,10.8493,-26.8015,10.8267,-27.0572,0.2565,10.99,3.773,2.223,2.418

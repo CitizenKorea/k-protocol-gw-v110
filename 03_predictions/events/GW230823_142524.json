@@ -1,0 +1,702 @@
+{
+  "schema": "k_protocol_event_prediction",
+  "schema_version": 3,
+  "protocol": "K-Protocol",
+  "protocol_version": "1.1.0",
+  "engine_sha256": "b6ea900583b604b357d660ca62bce9737643d64cea5207fda3182e6e3e6276a1",
+  "evaluated_utc": "2026-12-11T04:00:19Z",
+  "event": "GW230823_142524",
+  "status": "CLEAN_BBH",
+  "detectors": [
+    "H1",
+    "L1"
+  ],
+  "n_detectors": 2,
+  "geocenter_gps": 1376835942.5619,
+  "coherent_network_snr": 8.82,
+  "search": {
+    "mode": "blind",
+    "prior_source": "window_center_blind",
+    "search_center_gps": 1376835942.0,
+    "search_radius_s": 13.5,
+    "reference_gps": 1376835942.6,
+    "reference_source": "manifest_event_gps",
+    "trigger_offset_sec": -0.038,
+    "chi2_per_detector": {
+      "H1": 4.666,
+      "L1": 0.289
+    },
+    "pk_snr_per_detector": {
+      "H1": 7.461,
+      "L1": 4.762
+    },
+    "blind_time_recovered": true
+  },
+  "run_config": {
+    "search_mode": "blind",
+    "min_snr": 8.0,
+    "max_snr": 60.0,
+    "ringdown_mode": "forward",
+    "spin_prior": "isotropic_mc",
+    "rd_offset_ms": 1.5,
+    "ringdown_modes": "220_only",
+    "headline_window": "ringdown_alpha_insp_locked",
+    "cache_key": "5f105b1558bf21553433ac4f71b614a6170206c62892665c20890587f9c8f548"
+  },
+  "quality_flags": [],
+  "sky_localization": {
+    "ra_deg": 60.21,
+    "dec_deg": -50.31,
+    "abs_cos_iota_eff": 0.4141,
+    "inter_detector_delays_ms": {
+      "H1": 0.0,
+      "L1": -3.607
+    }
+  },
+  "tiers": {
+    "ligo_emulator": {
+      "description": "LIGO-style posterior emulator (3.5PN+Spin template, marginalised d_L with LambdaCDM source-frame volume prior); NOT an LVK PE run",
+      "empirical_fit_params": 27,
+      "parameters": [
+        {
+          "name": "chirp_mass_source",
+          "unit": "M_sun",
+          "best": 37.647,
+          "lower_error": -5.243,
+          "upper_error": 9.397,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "total_mass_source",
+          "unit": "M_sun",
+          "best": 89.76,
+          "lower_error": -15.41,
+          "upper_error": 25.88,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "final_mass_source",
+          "unit": "M_sun",
+          "best": 85.5,
+          "lower_error": -14.68,
+          "upper_error": 24.66,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "mass_1_source",
+          "unit": "M_sun",
+          "best": 55.87,
+          "lower_error": -11.32,
+          "upper_error": 18.19,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "mass_2_source",
+          "unit": "M_sun",
+          "best": 33.89,
+          "lower_error": -6.87,
+          "upper_error": 11.03,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "chirp_mass",
+          "unit": "M_sun",
+          "best": 49.958,
+          "lower_error": -4.812,
+          "upper_error": 4.812,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "final_mass",
+          "unit": "M_sun",
+          "best": 113.46,
+          "lower_error": -14.79,
+          "upper_error": 14.79,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "final_spin",
+          "unit": "",
+          "best": 0.8932,
+          "lower_error": -0.0963,
+          "upper_error": 0.0963,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "chi_eff",
+          "unit": "",
+          "best": 0.35,
+          "lower_error": -0.136,
+          "upper_error": 0.136,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "chi_p",
+          "unit": "",
+          "best": 0.0,
+          "lower_error": -0.0,
+          "upper_error": 0.2,
+          "error_kind": "fixed_pm_0.20"
+        },
+        {
+          "name": "symmetric_mass_ratio",
+          "unit": "",
+          "best": 0.235,
+          "lower_error": -0.03,
+          "upper_error": 0.015,
+          "error_kind": "fixed_pm_0.03"
+        },
+        {
+          "name": "luminosity_distance",
+          "unit": "Mpc",
+          "best": 1775.4,
+          "lower_error": -958.9,
+          "upper_error": 426.1,
+          "error_kind": "dl_posterior_p05_p95_quadrature_tier_cosmology_source_frame_prior"
+        },
+        {
+          "name": "redshift",
+          "unit": "",
+          "best": 0.327,
+          "lower_error": -0.1628,
+          "upper_error": 0.0662,
+          "error_kind": "propagated_from_luminosity_distance_interval"
+        },
+        {
+          "name": "network_matched_filter_snr",
+          "unit": "",
+          "best": 8.82,
+          "lower_error": -1.0,
+          "upper_error": 1.0,
+          "error_kind": "fixed_pm_1"
+        }
+      ],
+      "by_name": {
+        "chirp_mass_source": 37.647,
+        "total_mass_source": 89.76,
+        "final_mass_source": 85.5,
+        "mass_1_source": 55.87,
+        "mass_2_source": 33.89,
+        "chirp_mass": 49.958,
+        "final_mass": 113.46,
+        "final_spin": 0.8932,
+        "chi_eff": 0.35,
+        "chi_p": 0.0,
+        "symmetric_mass_ratio": 0.235,
+        "luminosity_distance": 1775.4,
+        "redshift": 0.327,
+        "network_matched_filter_snr": 8.82
+      },
+      "uncertainty_note": "lower_error/upper_error are heuristic scalings (see per-parameter error_kind), not posterior credible intervals.",
+      "qnm_modes_detector_frame": {
+        "220": {
+          "f_hz": 187.57,
+          "tau_ms": 8.538,
+          "Q": 5.031
+        },
+        "221": {
+          "f_hz": 186.38,
+          "tau_ms": 3.605,
+          "Q": 2.111
+        },
+        "330": {
+          "f_hz": 293.73,
+          "tau_ms": 8.421,
+          "Q": 7.771
+        },
+        "210": {
+          "f_hz": 144.69,
+          "tau_ms": 7.966,
+          "Q": 3.621
+        }
+      },
+      "radiated_energy_fraction": 0.04749
+    },
+    "standard_gr_27fit": {
+      "description": "Deterministic GR closure (27 NR/Berti fit coefficients in EOS/QNM, LambdaCDM), marginalised distance with LambdaCDM source-frame prior",
+      "empirical_fit_params": 27,
+      "parameters": [
+        {
+          "name": "chirp_mass_source",
+          "unit": "M_sun",
+          "best": 37.647,
+          "lower_error": -5.243,
+          "upper_error": 9.397,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "total_mass_source",
+          "unit": "M_sun",
+          "best": 89.76,
+          "lower_error": -15.41,
+          "upper_error": 25.88,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "final_mass_source",
+          "unit": "M_sun",
+          "best": 85.5,
+          "lower_error": -14.68,
+          "upper_error": 24.66,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "mass_1_source",
+          "unit": "M_sun",
+          "best": 55.87,
+          "lower_error": -11.32,
+          "upper_error": 18.19,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "mass_2_source",
+          "unit": "M_sun",
+          "best": 33.89,
+          "lower_error": -6.87,
+          "upper_error": 11.03,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "chirp_mass",
+          "unit": "M_sun",
+          "best": 49.958,
+          "lower_error": -4.812,
+          "upper_error": 4.812,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "final_mass",
+          "unit": "M_sun",
+          "best": 113.46,
+          "lower_error": -14.79,
+          "upper_error": 14.79,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "final_spin",
+          "unit": "",
+          "best": 0.8932,
+          "lower_error": -0.0963,
+          "upper_error": 0.0963,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "chi_eff",
+          "unit": "",
+          "best": 0.35,
+          "lower_error": -0.136,
+          "upper_error": 0.136,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "chi_p",
+          "unit": "",
+          "best": 0.0,
+          "lower_error": -0.0,
+          "upper_error": 0.2,
+          "error_kind": "fixed_pm_0.20"
+        },
+        {
+          "name": "symmetric_mass_ratio",
+          "unit": "",
+          "best": 0.235,
+          "lower_error": -0.03,
+          "upper_error": 0.015,
+          "error_kind": "fixed_pm_0.03"
+        },
+        {
+          "name": "luminosity_distance",
+          "unit": "Mpc",
+          "best": 1775.4,
+          "lower_error": -958.9,
+          "upper_error": 426.1,
+          "error_kind": "dl_posterior_p05_p95_quadrature_tier_cosmology_source_frame_prior"
+        },
+        {
+          "name": "redshift",
+          "unit": "",
+          "best": 0.327,
+          "lower_error": -0.1628,
+          "upper_error": 0.0662,
+          "error_kind": "propagated_from_luminosity_distance_interval"
+        },
+        {
+          "name": "network_matched_filter_snr",
+          "unit": "",
+          "best": 8.82,
+          "lower_error": -1.0,
+          "upper_error": 1.0,
+          "error_kind": "fixed_pm_1"
+        }
+      ],
+      "by_name": {
+        "chirp_mass_source": 37.647,
+        "total_mass_source": 89.76,
+        "final_mass_source": 85.5,
+        "mass_1_source": 55.87,
+        "mass_2_source": 33.89,
+        "chirp_mass": 49.958,
+        "final_mass": 113.46,
+        "final_spin": 0.8932,
+        "chi_eff": 0.35,
+        "chi_p": 0.0,
+        "symmetric_mass_ratio": 0.235,
+        "luminosity_distance": 1775.4,
+        "redshift": 0.327,
+        "network_matched_filter_snr": 8.82
+      },
+      "uncertainty_note": "lower_error/upper_error are heuristic scalings (see per-parameter error_kind), not posterior credible intervals.",
+      "qnm_modes_detector_frame": {
+        "220": {
+          "f_hz": 187.57,
+          "tau_ms": 8.538,
+          "Q": 5.031
+        },
+        "221": {
+          "f_hz": 186.38,
+          "tau_ms": 3.605,
+          "Q": 2.111
+        },
+        "330": {
+          "f_hz": 293.73,
+          "tau_ms": 8.421,
+          "Q": 7.771
+        },
+        "210": {
+          "f_hz": 144.69,
+          "tau_ms": 7.966,
+          "Q": 3.621
+        }
+      },
+      "radiated_energy_fraction": 0.04749
+    },
+    "pure_zeta_0fit": {
+      "description": "Zeta closure ((pi, zeta(3)) invariants, Kerr photon-sphere QNM, Lambda=0 metric slip), marginalised distance with its own Lambda=0 source-frame prior",
+      "empirical_fit_params": 0,
+      "zero_fit_scope": "Zero NR-fitted coefficients in the EOS/QNM/cosmology closure only. The IMR inspiral template is shared with the GR tier and the redshift map uses Z_VOID_SCALE and VOID_PERC_EXP, which are not derived constants.",
+      "parameters": [
+        {
+          "name": "chirp_mass_source",
+          "unit": "M_sun",
+          "best": 37.039,
+          "lower_error": -5.202,
+          "upper_error": 9.527,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "total_mass_source",
+          "unit": "M_sun",
+          "best": 88.31,
+          "lower_error": -15.26,
+          "upper_error": 26.16,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "final_mass_source",
+          "unit": "M_sun",
+          "best": 84.27,
+          "lower_error": -14.56,
+          "upper_error": 24.96,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "mass_1_source",
+          "unit": "M_sun",
+          "best": 54.97,
+          "lower_error": -11.2,
+          "upper_error": 18.34,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "mass_2_source",
+          "unit": "M_sun",
+          "best": 33.34,
+          "lower_error": -6.79,
+          "upper_error": 11.12,
+          "error_kind": "heuristic_snr_scaling_with_dl_z_propagation"
+        },
+        {
+          "name": "chirp_mass",
+          "unit": "M_sun",
+          "best": 49.958,
+          "lower_error": -4.812,
+          "upper_error": 4.812,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "final_mass",
+          "unit": "M_sun",
+          "best": 113.66,
+          "lower_error": -14.81,
+          "upper_error": 14.81,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "final_spin",
+          "unit": "",
+          "best": 0.8542,
+          "lower_error": -0.0963,
+          "upper_error": 0.0963,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "chi_eff",
+          "unit": "",
+          "best": 0.35,
+          "lower_error": -0.136,
+          "upper_error": 0.136,
+          "error_kind": "heuristic_snr_scaling_1sigma_approx"
+        },
+        {
+          "name": "chi_p",
+          "unit": "",
+          "best": 0.0,
+          "lower_error": -0.0,
+          "upper_error": 0.2,
+          "error_kind": "fixed_pm_0.20"
+        },
+        {
+          "name": "symmetric_mass_ratio",
+          "unit": "",
+          "best": 0.235,
+          "lower_error": -0.03,
+          "upper_error": 0.015,
+          "error_kind": "fixed_pm_0.03"
+        },
+        {
+          "name": "luminosity_distance",
+          "unit": "Mpc",
+          "best": 1772.9,
+          "lower_error": -962.0,
+          "upper_error": 428.3,
+          "error_kind": "dl_posterior_p05_p95_quadrature_tier_cosmology_source_frame_prior"
+        },
+        {
+          "name": "redshift",
+          "unit": "",
+          "best": 0.3488,
+          "lower_error": -0.1726,
+          "upper_error": 0.0692,
+          "error_kind": "propagated_from_luminosity_distance_interval"
+        },
+        {
+          "name": "network_matched_filter_snr",
+          "unit": "",
+          "best": 8.82,
+          "lower_error": -1.0,
+          "upper_error": 1.0,
+          "error_kind": "fixed_pm_1"
+        }
+      ],
+      "by_name": {
+        "chirp_mass_source": 37.039,
+        "total_mass_source": 88.31,
+        "final_mass_source": 84.27,
+        "mass_1_source": 54.97,
+        "mass_2_source": 33.34,
+        "chirp_mass": 49.958,
+        "final_mass": 113.66,
+        "final_spin": 0.8542,
+        "chi_eff": 0.35,
+        "chi_p": 0.0,
+        "symmetric_mass_ratio": 0.235,
+        "luminosity_distance": 1772.9,
+        "redshift": 0.3488,
+        "network_matched_filter_snr": 8.82
+      },
+      "uncertainty_note": "lower_error/upper_error are heuristic scalings (see per-parameter error_kind), not posterior credible intervals.",
+      "qnm_modes_detector_frame": {
+        "220": {
+          "f_hz": 178.6,
+          "tau_ms": 8.036,
+          "Q": 4.509
+        },
+        "221": {
+          "f_hz": 174.93,
+          "tau_ms": 2.413,
+          "Q": 1.326
+        },
+        "330": {
+          "f_hz": 283.39,
+          "tau_ms": 7.815,
+          "Q": 6.958
+        },
+        "210": {
+          "f_hz": 144.11,
+          "tau_ms": 7.942,
+          "Q": 3.596
+        }
+      },
+      "radiated_energy_fraction": 0.04577
+    }
+  },
+  "pure_noise_convergence_audit": {
+    "standard_gr_27fit": {
+      "ringdown_mode": "forward",
+      "f_blind_ringdown_hz": 172.0,
+      "f220_pred_hz": 187.57,
+      "f220_rel_dev_vs_blind": 0.0905,
+      "reduced_chi2_noise_ratio": 1.0389,
+      "rss_whitened": 1446.156497,
+      "rss_ringdown_whitened": 343.36274,
+      "n_samples": 1392,
+      "n_fitted_amplitude_params": 1,
+      "n_fitted_params_ringdown_window": 0,
+      "alpha_network_full_imr": 0.9671,
+      "alpha_inspiral_locked": 0.7765,
+      "alpha_per_detector_diag": {
+        "H1": 1.0154,
+        "L1": 0.8353
+      },
+      "alpha_per_detector": {
+        "H1": 1.0154,
+        "L1": 0.8353
+      },
+      "alpha_clipped_detectors": [],
+      "alpha_far_from_unity_detectors": [],
+      "alpha_clipping": "none",
+      "windows": {
+        "inspiral_window_ms": [
+          -140,
+          0
+        ],
+        "inspiral": {
+          "rss_whitened": 1108.627391,
+          "n_samples": 1146,
+          "reduced_chi2": 0.9674,
+          "raw_inter_detector_corr_r": 0.0791,
+          "residual_inter_detector_corr_r": 0.0273,
+          "null_corr_95pct_bound": 0.212,
+          "residual_kurtosis_pearson": 3.384
+        },
+        "ringdown_window_ms": [
+          0,
+          30
+        ],
+        "ringdown": {
+          "rss_whitened": 343.36274,
+          "n_samples": 246,
+          "reduced_chi2": 1.3958,
+          "raw_inter_detector_corr_r": 0.1488,
+          "residual_inter_detector_corr_r": 0.0565,
+          "null_corr_95pct_bound": 0.458,
+          "residual_kurtosis_pearson": 3.495
+        },
+        "full_imr_window_ms": [
+          -140,
+          30
+        ],
+        "full_imr": {
+          "rss_whitened": 1446.156497,
+          "n_samples": 1392,
+          "reduced_chi2": 1.0389,
+          "raw_inter_detector_corr_r": 0.1097,
+          "residual_inter_detector_corr_r": 0.0435,
+          "null_corr_95pct_bound": 0.1924,
+          "residual_kurtosis_pearson": 3.43
+        }
+      },
+      "raw_inter_detector_corr_r": 0.1097,
+      "residual_inter_detector_corr_r": 0.0435,
+      "null_corr_95pct_bound": 0.1924,
+      "residual_kurtosis_pearson": 3.43
+    },
+    "pure_zeta_0fit": {
+      "ringdown_mode": "forward",
+      "f_blind_ringdown_hz": 172.0,
+      "f220_pred_hz": 178.6,
+      "f220_rel_dev_vs_blind": 0.0383,
+      "reduced_chi2_noise_ratio": 1.029,
+      "rss_whitened": 1432.429591,
+      "rss_ringdown_whitened": 332.146106,
+      "n_samples": 1392,
+      "n_fitted_amplitude_params": 1,
+      "n_fitted_params_ringdown_window": 0,
+      "alpha_network_full_imr": 1.0238,
+      "alpha_inspiral_locked": 0.7721,
+      "alpha_per_detector_diag": {
+        "H1": 1.0648,
+        "L1": 0.9117
+      },
+      "alpha_per_detector": {
+        "H1": 1.0648,
+        "L1": 0.9117
+      },
+      "alpha_clipped_detectors": [],
+      "alpha_far_from_unity_detectors": [],
+      "alpha_clipping": "none",
+      "windows": {
+        "inspiral_window_ms": [
+          -140,
+          0
+        ],
+        "inspiral": {
+          "rss_whitened": 1110.188778,
+          "n_samples": 1146,
+          "reduced_chi2": 0.9688,
+          "raw_inter_detector_corr_r": 0.0791,
+          "residual_inter_detector_corr_r": 0.0283,
+          "null_corr_95pct_bound": 0.2161,
+          "residual_kurtosis_pearson": 3.396
+        },
+        "ringdown_window_ms": [
+          0,
+          30
+        ],
+        "ringdown": {
+          "rss_whitened": 332.146106,
+          "n_samples": 246,
+          "reduced_chi2": 1.3502,
+          "raw_inter_detector_corr_r": 0.1488,
+          "residual_inter_detector_corr_r": 0.0198,
+          "null_corr_95pct_bound": 0.4668,
+          "residual_kurtosis_pearson": 3.605
+        },
+        "full_imr_window_ms": [
+          -140,
+          30
+        ],
+        "full_imr": {
+          "rss_whitened": 1432.429591,
+          "n_samples": 1392,
+          "reduced_chi2": 1.029,
+          "raw_inter_detector_corr_r": 0.1097,
+          "residual_inter_detector_corr_r": 0.0344,
+          "null_corr_95pct_bound": 0.1961,
+          "residual_kurtosis_pearson": 3.431
+        }
+      },
+      "raw_inter_detector_corr_r": 0.1097,
+      "residual_inter_detector_corr_r": 0.0344,
+      "null_corr_95pct_bound": 0.1961,
+      "residual_kurtosis_pearson": 3.431
+    },
+    "comparative_verdict": {
+      "delta_chi2_gr_minus_zeta": 11.216634,
+      "delta_chi2_headline_window": "ringdown_0to30ms_alpha_insp_locked_0_fitted_params",
+      "delta_chi2_ringdown_gr_minus_zeta": 11.216634,
+      "delta_chi2_full_imr_gr_minus_zeta": 13.726906,
+      "delta_chi2_inspiral_gr_minus_zeta": -1.561387,
+      "delta_chi2_note": "RSS_GR - RSS_zeta; positive favours zeta. Headline = ringdown window [0,+30] ms with the network amplitude alpha fixed on the pre-merger window (0 fitted parameters in the window). 'full_imr' refits one network amplitude over [-140,+30] ms. The inspiral window is a null/consistency check (tiers share the inspiral template). Single-event values are not independent across events sharing noise features.",
+      "delta_reduced_chi2_gr_minus_zeta": 0.0099,
+      "delta_abs_res_corr_gr_minus_zeta": 0.0091,
+      "noise_floor_consistent_gr": true,
+      "noise_floor_consistent_zeta": true,
+      "zeta_noise_floor_converged": true,
+      "criteria": {
+        "reduced_chi2_range": [
+          0.55,
+          1.65
+        ],
+        "abs_residual_corr_max": "max(0.38, 1.35 * null_corr_95pct_bound)"
+      },
+      "dl_ml_over_marginal_p50_ratio": 0.2807,
+      "volume_prior_distance_inflation_pct": 256.19,
+      "dl_zeta_prior_p50_mpc": 1772.94,
+      "dl_euclid_prior_p50_mpc": 1868.82,
+      "dl_flat_prior_p50_mpc": 1583.77,
+      "dl_note": "Distance = median of a quadrature posterior marginalised over sky, cos(iota), psi and phase. Prior = source-frame comoving-volume element of each tier's own d_L(z) (no empirical taper): Tier A and B flat LambdaCDM, Tier C Lambda=0 void slip. The raw ML distance is face-on biased (~-50% in injections). Euclid/flat-prior medians are reported as diagnostics."
+    }
+  },
+  "runtime_sec": 23.645
+}

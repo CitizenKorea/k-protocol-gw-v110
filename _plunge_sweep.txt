@@ -1,0 +1,298 @@
+
+#### PLUNGE_POWER = 1.6667
+
+== GW150914: engine (Mc=27.44, eta=0.248, chi=-0.35)  | grid max rho2=557.02 at chi=-0.30, eta=0.250, Mc=28.54
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -368.1 -350.4 -156.8 -368.2 -410.1 -441.7 -469.0 -457.7
+    0.140  -390.6 -310.9 -80.3 -210.2 -357.0 -383.2 -408.3 -407.7
+    0.235  -365.5 -87.2 -14.5 -108.6 -218.1 -300.5 -355.3 -372.8
+    0.250  -349.3 -81.1  +0.0 -88.5 -188.1 -282.7 -346.1 -358.7
+   profile over eta: argmax chi = -0.30 | Delta rho2 at chi=0: -88.45 | chi range within Delta rho2 > -2: [-0.30, -0.30]
+
+#### PLUNGE_POWER = 2.0000
+
+== GW150914: engine (Mc=29.23, eta=0.248, chi=-0.15)  | grid max rho2=564.91 at chi=-0.10, eta=0.250, Mc=30.40
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -386.7 -388.9 -170.0 -217.8 -326.9 -378.8 -348.4 -372.1
+    0.140  -402.3 -371.0 -54.4 -118.4 -173.5 -204.7 -244.7 -210.7
+    0.235  -385.5 -161.7 -42.0  -8.8 -36.9 -33.0 -22.4 -32.6
+    0.250  -371.7 -155.0 -22.2  +0.0 -23.0 -27.3 -18.7 -25.4
+   profile over eta: argmax chi = -0.10 | Delta rho2 at chi=0: +0.00 | chi range within Delta rho2 > -2: [-0.10, -0.10]
+
+#### PLUNGE_POWER = 2.6667
+
+== GW150914: engine (Mc=28.06, eta=0.180, chi=+0.15)  | grid max rho2=537.62 at chi=+0.50, eta=0.140, Mc=29.19
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -367.5 -374.5 -263.9 -75.3 -100.7 -101.2 -81.4 -35.6
+    0.140  -380.6 -366.1 -109.2 -39.8 -22.9 -19.0  +0.0 -22.8
+    0.235  -350.3 -214.3 -88.8 -64.6 -25.2 -47.0 -76.1 -74.4
+    0.250  -342.5 -187.0 -98.2 -68.4 -45.8 -64.3 -79.9 -83.7
+   profile over eta: argmax chi = +0.50 | Delta rho2 at chi=0: -39.79 | chi range within Delta rho2 > -2: [+0.50, +0.50]
+
+#### PLUNGE_POWER = 3.0000
+
+== GW150914: engine (Mc=27.48, eta=0.180, chi=+0.10)  | grid max rho2=510.15 at chi=+0.70, eta=0.095, Mc=26.20
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -342.6 -349.3 -281.5 -66.4 -48.9 -51.6 -22.8  +0.0
+    0.140  -353.6 -346.9 -126.1 -55.4 -26.8 -27.7  -7.6 -94.4
+    0.235  -322.2 -200.2 -79.2 -70.7 -69.2 -104.0 -119.7 -115.3
+    0.250  -320.5 -173.8 -95.8 -80.0 -87.0 -109.7 -118.6 -117.6
+   profile over eta: argmax chi = +0.70 | Delta rho2 at chi=0: -55.41 | chi range within Delta rho2 > -2: [+0.70, +0.70]
+   (64.8 s)
+
+#### PLUNGE_POWER = 1.6667
+
+== GW170104: engine (Mc=22.29, eta=0.248, chi=-0.40)  | grid max rho2=155.71 at chi=-0.30, eta=0.235, Mc=23.18
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -103.1 -92.8 -54.8 -81.1 -96.0 -107.9 -107.5 -110.8
+    0.140  -103.6 -61.2 -36.9 -77.4 -82.9 -84.9 -99.8 -108.3
+    0.235  -71.7 -21.9  +0.0 -44.3 -72.3 -71.5 -78.5 -76.3
+    0.250  -70.3  -8.8  -6.7 -36.6 -63.3 -73.7 -77.9 -73.8
+   profile over eta: argmax chi = -0.30 | Delta rho2 at chi=0: -36.60 | chi range within Delta rho2 > -2: [-0.30, -0.30]
+
+#### PLUNGE_POWER = 2.0000
+
+== GW170104: engine (Mc=23.58, eta=0.235, chi=-0.25)  | grid max rho2=159.99 at chi=-0.30, eta=0.235, Mc=22.48
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -106.5 -101.2 -50.9 -69.1 -80.7 -82.6 -80.6 -88.0
+    0.140  -102.8 -100.9 -24.9 -44.2 -68.5 -80.7 -85.5 -84.1
+    0.235  -75.1 -29.5  +0.0 -10.9 -26.2 -31.4 -40.4 -45.7
+    0.250  -68.2 -26.5 -10.0 -18.2 -26.1 -34.5 -36.5 -41.6
+   profile over eta: argmax chi = -0.30 | Delta rho2 at chi=0: -10.89 | chi range within Delta rho2 > -2: [-0.30, -0.30]
+
+#### PLUNGE_POWER = 2.6667
+
+== GW170104: engine (Mc=24.17, eta=0.210, chi=+0.00)  | grid max rho2=160.23 at chi=+0.50, eta=0.140, Mc=25.14
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -107.8 -112.7 -84.6 -18.2 -27.5 -32.1 -39.0 -12.3
+    0.140  -109.1 -105.8 -22.7  -4.5  -4.8 -17.8  +0.0  -5.3
+    0.235  -89.0 -55.2 -32.3 -16.3  -0.2 -14.3 -10.8  -8.5
+    0.250  -73.3 -44.9 -23.1 -20.2  -6.1 -10.8  -8.4  -9.5
+   profile over eta: argmax chi = +0.50 | Delta rho2 at chi=0: -4.51 | chi range within Delta rho2 > -2: [+0.10, +0.50]
+
+#### PLUNGE_POWER = 3.0000
+
+== GW170104: engine (Mc=23.42, eta=0.180, chi=+0.05)  | grid max rho2=158.02 at chi=+0.70, eta=0.095, Mc=22.33
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -105.0 -108.6 -97.0 -19.0 -14.5 -23.1  -5.8  +0.0
+    0.140  -98.7 -100.7 -22.3  -7.7  -3.2 -12.4  -1.1  -9.7
+    0.235  -75.1 -52.2 -29.7 -26.5 -12.9 -20.9 -18.8 -21.8
+    0.250  -75.3 -44.4 -26.0 -18.2 -20.5 -17.6 -20.9 -26.1
+   profile over eta: argmax chi = +0.70 | Delta rho2 at chi=0: -7.71 | chi range within Delta rho2 > -2: [+0.50, +0.70]
+   (62.5 s)
+
+#### PLUNGE_POWER = 1.6667
+
+== GW170823: engine (Mc=29.16, eta=0.235, chi=-0.35)  | grid max rho2=118.95 at chi=-0.30, eta=0.250, Mc=32.85
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -77.2 -61.7 -33.7 -76.9 -92.2 -94.2 -89.5 -83.7
+    0.140  -71.1 -36.5 -15.6 -49.3 -62.7 -80.6 -88.1 -85.2
+    0.235  -58.6 -17.1  -0.8 -16.3 -51.6 -64.3 -76.3 -79.9
+    0.250  -52.2 -14.2  +0.0 -12.4 -46.5 -64.3 -71.4 -75.3
+   profile over eta: argmax chi = -0.30 | Delta rho2 at chi=0: -12.39 | chi range within Delta rho2 > -2: [-0.30, -0.30]
+
+#### PLUNGE_POWER = 2.0000
+
+== GW170823: engine (Mc=35.77, eta=0.248, chi=-0.10)  | grid max rho2=118.02 at chi=+0.10, eta=0.250, Mc=40.30
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -73.8 -68.2 -40.5 -51.0 -67.8 -66.4 -64.2 -47.6
+    0.140  -75.1 -61.8 -12.9 -21.7 -33.1 -39.0 -38.4 -22.8
+    0.235  -77.4 -32.1  -3.6  -0.6  -2.9  -2.4  -4.9  -5.9
+    0.250  -75.2 -25.1  -3.8  -0.2  +0.0  -1.6  -7.1  -5.7
+   profile over eta: argmax chi = +0.10 | Delta rho2 at chi=0: -0.17 | chi range within Delta rho2 > -2: [-0.10, +0.30]
+
+#### PLUNGE_POWER = 2.6667
+
+== GW170823: engine (Mc=30.72, eta=0.180, chi=+0.00)  | grid max rho2=117.51 at chi=+0.50, eta=0.140, Mc=34.61
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -75.5 -71.0 -36.1 -18.1 -23.3 -22.5 -18.4  -5.5
+    0.140  -71.3 -68.2 -11.3  -3.7  -7.1  -6.8  +0.0 -11.7
+    0.235  -58.8 -33.7 -18.7 -11.6 -11.4 -16.5 -17.9 -17.6
+    0.250  -55.3 -34.2 -16.9 -13.2 -15.2 -18.6 -15.6 -15.6
+   profile over eta: argmax chi = +0.50 | Delta rho2 at chi=0: -3.69 | chi range within Delta rho2 > -2: [+0.50, +0.50]
+
+#### PLUNGE_POWER = 3.0000
+
+== GW170823: engine (Mc=29.07, eta=0.180, chi=+0.00)  | grid max rho2=111.66 at chi=+0.10, eta=0.140, Mc=27.71
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -65.6 -67.3 -36.1 -14.0 -13.8 -11.0  -8.5  -0.5
+    0.140  -61.9 -60.5 -13.0  -5.4  +0.0  -0.1  -0.2 -14.7
+    0.235  -49.1 -34.6 -16.5 -10.8 -15.0 -17.6 -16.8 -16.9
+    0.250  -53.2 -31.2 -20.0 -13.8 -16.2 -17.5 -17.1 -15.7
+   profile over eta: argmax chi = +0.10 | Delta rho2 at chi=0: -5.42 | chi range within Delta rho2 > -2: [+0.10, +0.70]
+   (73.2 s)
+
+#### PLUNGE_POWER = 1.6667
+
+== GW190814: engine (Mc=6.37, eta=0.140, chi=-0.45)  | grid max rho2=340.66 at chi=-0.70, eta=0.140, Mc=6.08
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -208.6 -181.3 -65.3 -210.5 -64.2 -196.0 -190.0 -158.9
+    0.140   +0.0 -201.0 -96.4 -36.0 -163.3 -146.8 -197.2 -189.9
+    0.235  -77.4 -147.2 -129.3 -130.1 -187.4 -210.1 -212.5 -198.7
+    0.250  -60.0 -167.3 -144.8 -182.3 -196.7 -216.6 -210.7 -199.2
+   profile over eta: argmax chi = -0.70 | Delta rho2 at chi=0: -35.97 | chi range within Delta rho2 > -2: [-0.70, -0.70]
+
+#### PLUNGE_POWER = 2.0000
+
+== GW190814: engine (Mc=6.37, eta=0.140, chi=-0.45)  | grid max rho2=341.09 at chi=-0.70, eta=0.140, Mc=6.08
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -209.6 -179.2 -60.6 -201.2 -45.3 -188.8 -175.5 -141.2
+    0.140   +0.0 -201.3 -79.9 -29.1 -150.2 -139.6 -194.3 -195.8
+    0.235  -76.9 -143.4 -127.1 -124.1 -188.5 -197.2 -211.3 -195.9
+    0.250  -58.8 -169.6 -143.4 -170.4 -198.5 -206.5 -211.7 -198.0
+   profile over eta: argmax chi = -0.70 | Delta rho2 at chi=0: -29.05 | chi range within Delta rho2 > -2: [-0.70, -0.70]
+
+#### PLUNGE_POWER = 2.6667
+
+== GW190814: engine (Mc=6.37, eta=0.140, chi=-0.45)  | grid max rho2=340.94 at chi=-0.70, eta=0.140, Mc=6.08
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -209.3 -177.8 -100.9 -207.6 -37.2 -90.0 -162.3 -108.8
+    0.140   +0.0 -201.7 -94.0 -42.3 -149.2 -132.7 -142.0 -185.1
+    0.235  -74.9 -142.3 -137.0 -134.3 -188.1 -191.2 -205.4 -198.6
+    0.250  -59.0 -173.3 -134.1 -154.2 -197.2 -187.9 -213.4 -191.5
+   profile over eta: argmax chi = -0.70 | Delta rho2 at chi=0: -42.28 | chi range within Delta rho2 > -2: [-0.70, -0.70]
+
+#### PLUNGE_POWER = 3.0000
+
+== GW190814: engine (Mc=6.53, eta=0.210, chi=-0.65)  | grid max rho2=290.29 at chi=+0.50, eta=0.095, Mc=6.79
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -136.6 -128.5  -7.7 -169.1 -84.1 -27.0  +0.0 -166.1
+    0.140  -155.1 -81.4 -146.1 -74.1 -26.4 -116.1 -83.0 -108.6
+    0.235  -47.8 -61.4 -128.4 -80.4 -102.7 -127.8 -143.2 -156.0
+    0.250  -54.3 -39.6 -141.3 -93.0 -81.3 -144.6 -156.0 -143.1
+   profile over eta: argmax chi = +0.50 | Delta rho2 at chi=0: -74.09 | chi range within Delta rho2 > -2: [+0.50, +0.50]
+   (87.8 s)
+
+#### PLUNGE_POWER = 1.6667
+
+== GW200129_065458: engine (Mc=26.30, eta=0.235, chi=-0.35)  | grid max rho2=637.96 at chi=-0.30, eta=0.250, Mc=27.35
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -405.4 -320.8 -197.2 -431.6 -454.3 -487.7 -488.6 -491.3
+    0.140  -435.6 -287.1 -90.2 -255.2 -421.5 -433.1 -438.7 -414.4
+    0.235  -344.9 -99.4  -3.8 -104.0 -205.8 -309.5 -399.1 -410.1
+    0.250  -333.2 -91.2  +0.0 -80.6 -170.3 -269.1 -370.9 -401.8
+   profile over eta: argmax chi = -0.30 | Delta rho2 at chi=0: -80.60 | chi range within Delta rho2 > -2: [-0.30, -0.30]
+
+#### PLUNGE_POWER = 2.0000
+
+== GW200129_065458: engine (Mc=27.71, eta=0.235, chi=-0.20)  | grid max rho2=631.22 at chi=-0.10, eta=0.235, Mc=28.82
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -402.8 -358.3 -177.0 -247.5 -362.8 -394.6 -419.9 -390.5
+    0.140  -430.9 -327.6 -47.2 -122.5 -201.9 -241.1 -272.3 -213.0
+    0.235  -390.7 -131.3 -15.5  +0.0 -33.4 -41.7 -61.5 -73.3
+    0.250  -349.8 -142.7 -18.2  -8.4 -30.3 -48.2 -62.9 -72.6
+   profile over eta: argmax chi = -0.10 | Delta rho2 at chi=0: +0.00 | chi range within Delta rho2 > -2: [-0.10, -0.10]
+
+#### PLUNGE_POWER = 2.6667
+
+== GW200129_065458: engine (Mc=26.56, eta=0.180, chi=+0.00)  | grid max rho2=599.92 at chi=+0.50, eta=0.140, Mc=29.92
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -377.1 -378.4 -227.1 -109.3 -109.5 -113.3 -88.3 -25.0
+    0.140  -409.0 -353.9 -87.3 -40.6 -34.0  -6.9  +0.0 -53.3
+    0.235  -329.6 -181.2 -101.6 -54.1 -55.2 -53.9 -96.7 -96.5
+    0.250  -294.8 -192.1 -109.6 -59.5 -58.6 -68.8 -105.9 -92.7
+   profile over eta: argmax chi = +0.50 | Delta rho2 at chi=0: -40.60 | chi range within Delta rho2 > -2: [+0.50, +0.50]
+
+#### PLUNGE_POWER = 3.0000
+
+== GW200129_065458: engine (Mc=25.64, eta=0.180, chi=+0.00)  | grid max rho2=568.06 at chi=+0.70, eta=0.095, Mc=26.66
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -349.7 -350.3 -212.1 -68.7 -71.7 -42.6 -24.1  +0.0
+    0.140  -380.7 -345.2 -86.1 -40.7 -19.5  -1.1  -8.3 -90.2
+    0.235  -279.0 -194.8 -129.0 -85.1 -87.0 -96.2 -114.3 -120.2
+    0.250  -258.3 -191.8 -123.7 -90.8 -92.2 -109.8 -117.3 -114.4
+   profile over eta: argmax chi = +0.70 | Delta rho2 at chi=0: -40.68 | chi range within Delta rho2 > -2: [+0.30, +0.70]
+   (83.1 s)
+
+#### PLUNGE_POWER = 1.6667
+
+== GW200224_222234: engine (Mc=33.20, eta=0.235, chi=-0.35)  | grid max rho2=315.70 at chi=-0.30, eta=0.235, Mc=34.53
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -139.9 -125.4 -94.1 -229.1 -225.3 -238.7 -233.9 -221.4
+    0.140  -154.2 -93.0 -47.6 -129.4 -203.9 -209.2 -202.3 -201.7
+    0.235  -153.7 -30.5  +0.0 -36.2 -93.8 -128.0 -162.3 -171.3
+    0.250  -144.7 -29.1  -1.4 -25.7 -74.2 -117.2 -153.0 -163.0
+   profile over eta: argmax chi = -0.30 | Delta rho2 at chi=0: -25.70 | chi range within Delta rho2 > -2: [-0.30, -0.30]
+
+#### PLUNGE_POWER = 2.0000
+
+== GW200224_222234: engine (Mc=38.88, eta=0.248, chi=-0.10)  | grid max rho2=319.75 at chi=+0.30, eta=0.235, Mc=47.17
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -159.9 -166.7 -110.1 -143.7 -218.7 -223.2 -164.6 -126.4
+    0.140  -162.3 -131.5 -47.0 -64.4 -101.1 -116.4 -120.5 -64.3
+    0.235  -162.6 -87.0 -14.2  -1.1  -5.6  +0.0 -14.2 -17.2
+    0.250  -159.3 -79.6 -14.9  -3.7  -0.1  -9.7 -17.1 -14.8
+   profile over eta: argmax chi = +0.30 | Delta rho2 at chi=0: -1.08 | chi range within Delta rho2 > -2: [-0.10, +0.30]
+
+#### PLUNGE_POWER = 2.6667
+
+== GW200224_222234: engine (Mc=31.82, eta=0.180, chi=+0.00)  | grid max rho2=313.88 at chi=+0.50, eta=0.140, Mc=35.85
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -152.0 -148.3 -88.9 -57.7 -72.5 -75.9 -64.0 -19.9
+    0.140  -159.0 -138.5 -28.8 -19.0 -21.4 -14.8  +0.0 -28.9
+    0.235  -153.8 -79.7 -51.1 -34.9 -32.6 -40.8 -60.3 -60.0
+    0.250  -144.5 -81.5 -54.8 -39.5 -38.2 -47.2 -62.3 -62.1
+   profile over eta: argmax chi = +0.50 | Delta rho2 at chi=0: -19.01 | chi range within Delta rho2 > -2: [+0.50, +0.50]
+
+#### PLUNGE_POWER = 3.0000
+
+== GW200224_222234: engine (Mc=30.72, eta=0.180, chi=+0.00)  | grid max rho2=302.02 at chi=+0.70, eta=0.095, Mc=31.95
+   Delta rho2 = rho2(chi,eta) - grid max   (0 = best; more negative = disfavoured)
+   eta\chi  -0.7  -0.5  -0.3  -0.1  +0.1  +0.3  +0.5  +0.7
+    0.095  -140.4 -139.6 -89.4 -35.4 -40.5 -35.0 -20.8  +0.0
+    0.140  -147.9 -133.2 -34.5 -15.2  -7.2  -2.6 -11.1 -50.8
+    0.235  -139.4 -77.9 -56.1 -44.6 -48.8 -57.9 -60.7 -58.8
+    0.250  -132.4 -85.5 -61.1 -50.4 -53.3 -67.0 -57.4 -55.5
+   profile over eta: argmax chi = +0.70 | Delta rho2 at chi=0: -15.16 | chi range within Delta rho2 > -2: [+0.70, +0.70]
+   (85.9 s)
+
+=== SUMMARY: grid-max rho2 / chi / eta / Mc per PLUNGE_POWER (higher rho2 and chi near LVK = better) ===
+  GW150914|p=1.6667                rho2=  557.02  chi=-0.30  eta=0.250  Mc=28.54  (engine search: Mc=27.44 eta=0.248 chi=-0.35)
+  GW150914|p=2.0000                rho2=  564.91  chi=-0.10  eta=0.250  Mc=30.40  (engine search: Mc=29.23 eta=0.248 chi=-0.15)
+  GW150914|p=2.6667                rho2=  537.62  chi=+0.50  eta=0.140  Mc=29.19  (engine search: Mc=28.06 eta=0.180 chi=+0.15)
+  GW150914|p=3.0000                rho2=  510.15  chi=+0.70  eta=0.095  Mc=26.20  (engine search: Mc=27.48 eta=0.180 chi=+0.10)
+  GW170104|p=1.6667                rho2=  155.71  chi=-0.30  eta=0.235  Mc=23.18  (engine search: Mc=22.29 eta=0.248 chi=-0.40)
+  GW170104|p=2.0000                rho2=  159.99  chi=-0.30  eta=0.235  Mc=22.48  (engine search: Mc=23.58 eta=0.235 chi=-0.25)
+  GW170104|p=2.6667                rho2=  160.23  chi=+0.50  eta=0.140  Mc=25.14  (engine search: Mc=24.17 eta=0.210 chi=+0.00)
+  GW170104|p=3.0000                rho2=  158.02  chi=+0.70  eta=0.095  Mc=22.33  (engine search: Mc=23.42 eta=0.180 chi=+0.05)
+  GW170823|p=1.6667                rho2=  118.95  chi=-0.30  eta=0.250  Mc=32.85  (engine search: Mc=29.16 eta=0.235 chi=-0.35)
+  GW170823|p=2.0000                rho2=  118.02  chi=+0.10  eta=0.250  Mc=40.30  (engine search: Mc=35.77 eta=0.248 chi=-0.10)
+  GW170823|p=2.6667                rho2=  117.51  chi=+0.50  eta=0.140  Mc=34.61  (engine search: Mc=30.72 eta=0.180 chi=+0.00)
+  GW170823|p=3.0000                rho2=  111.66  chi=+0.10  eta=0.140  Mc=27.71  (engine search: Mc=29.07 eta=0.180 chi=+0.00)
+  GW190814|p=1.6667                rho2=  340.66  chi=-0.70  eta=0.140  Mc=6.08  (engine search: Mc=6.37 eta=0.140 chi=-0.45)
+  GW190814|p=2.0000                rho2=  341.09  chi=-0.70  eta=0.140  Mc=6.08  (engine search: Mc=6.37 eta=0.140 chi=-0.45)
+  GW190814|p=2.6667                rho2=  340.94  chi=-0.70  eta=0.140  Mc=6.08  (engine search: Mc=6.37 eta=0.140 chi=-0.45)
+  GW190814|p=3.0000                rho2=  290.29  chi=+0.50  eta=0.095  Mc=6.79  (engine search: Mc=6.53 eta=0.210 chi=-0.65)
+  GW200129_065458|p=1.6667         rho2=  637.96  chi=-0.30  eta=0.250  Mc=27.35  (engine search: Mc=26.30 eta=0.235 chi=-0.35)
+  GW200129_065458|p=2.0000         rho2=  631.22  chi=-0.10  eta=0.235  Mc=28.82  (engine search: Mc=27.71 eta=0.235 chi=-0.20)
+  GW200129_065458|p=2.6667         rho2=  599.92  chi=+0.50  eta=0.140  Mc=29.92  (engine search: Mc=26.56 eta=0.180 chi=+0.00)
+  GW200129_065458|p=3.0000         rho2=  568.06  chi=+0.70  eta=0.095  Mc=26.66  (engine search: Mc=25.64 eta=0.180 chi=+0.00)
+  GW200224_222234|p=1.6667         rho2=  315.70  chi=-0.30  eta=0.235  Mc=34.53  (engine search: Mc=33.20 eta=0.235 chi=-0.35)
+  GW200224_222234|p=2.0000         rho2=  319.75  chi=+0.30  eta=0.235  Mc=47.17  (engine search: Mc=38.88 eta=0.248 chi=-0.10)
+  GW200224_222234|p=2.6667         rho2=  313.88  chi=+0.50  eta=0.140  Mc=35.85  (engine search: Mc=31.82 eta=0.180 chi=+0.00)
+  GW200224_222234|p=3.0000         rho2=  302.02  chi=+0.70  eta=0.095  Mc=31.95  (engine search: Mc=30.72 eta=0.180 chi=+0.00)
+
+Saved E:\중력파자료\chi_profile_diagnostic.json

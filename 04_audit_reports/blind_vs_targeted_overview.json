@@ -1,0 +1,22 @@
+{
+  "generated_utc": "2026-12-11T05:47:17Z",
+  "blind_time_recovery": {
+    "tolerance_sec": 1.5,
+    "events_with_reference_gps": 140,
+    "events_recovered_within_tol": 125,
+    "recovery_rate_pct": 89.29,
+    "median_abs_timing_error_ms_on_hits": 27.2
+  },
+  "targeted_time_recovery": {
+    "tolerance_sec": 1.5,
+    "events_with_reference_gps": 138,
+    "events_recovered_within_tol": null,
+    "recovery_rate_pct": null,
+    "median_abs_timing_error_ms_on_hits": 28.65,
+    "note": "by_construction_targeted_window"
+  },
+  "targeted_time_recovery_note": "null by construction: targeted search window is +/-1.25 s around the reference GPS",
+  "blind_clean_count": 140,
+  "targeted_clean_count": 138,
+  "config_mismatch_blind_vs_targeted": []
+}

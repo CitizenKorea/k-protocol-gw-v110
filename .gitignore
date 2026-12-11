@@ -1,0 +1,10 @@
+01_raw_strain/
+02_ligo_official/
+__pycache__/
+*.pyc
+*.hdf5
+*.h5
+code_and_data.zip
+.DS_Store
+*.pdf
+*.tex

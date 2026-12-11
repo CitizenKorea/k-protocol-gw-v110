@@ -1,0 +1,4849 @@
+[
+  {
+    "event": "151008",
+    "search_mode": "blind",
+    "cache_key": "560e5cecd5ea8c9d0601fe6190d28062b388337e56c404ab2f78e8e7c70dd2d7",
+    "reference_gps": 1128348574.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.23 < threshold 8.00",
+    "coherent_snr": 7.23,
+    "mc_det_est": 13.71,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1128348575.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1128348574.5,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -2.813,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 6.826,
+        "L1": 2.505
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 25.742
+  },
+  {
+    "event": "151012.2",
+    "search_mode": "blind",
+    "cache_key": "eb3e3d4ccbd69423e53941996cafba3828ddbb8fea13e4fb6b5a66f4059edfea",
+    "reference_gps": 1128666662.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.87 < threshold 8.00",
+    "coherent_snr": 6.87,
+    "mc_det_est": 10.25,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1128666663.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1128666662.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -1.336,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.164,
+        "L1": 4.618
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 22.484
+  },
+  {
+    "event": "151116",
+    "search_mode": "blind",
+    "cache_key": "b8b69a11260d477ba08a05f4845417234900f2e500fcb7e3cd933b817eda9eb2",
+    "reference_gps": 1131748925.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.53 < threshold 8.00",
+    "coherent_snr": 6.53,
+    "mc_det_est": 7.21,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1131748926.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1131748925.7,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -6.159,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.073,
+        "L1": 5.117
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 26.83
+  },
+  {
+    "event": "161202",
+    "search_mode": "blind",
+    "cache_key": "bf16e1a90e3d840d8b8c857cf345fabdebb0ad2559200c2832f40df946dbbfb9",
+    "reference_gps": 1164686041.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.92 < threshold 8.00",
+    "coherent_snr": 7.92,
+    "mc_det_est": 31.24,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1164686042.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1164686041.9,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 1.51,
+      "chi2_per_detector": {
+        "H1": 0.143,
+        "L1": 0.189
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.484,
+        "L1": 6.549
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 15.054
+  },
+  {
+    "event": "161217",
+    "search_mode": "blind",
+    "cache_key": "02dd4bb31940ba3939ff5bd888e2c5357f8bb7ffe4c8bab23274391049f63294",
+    "reference_gps": 1165994201.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.77,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE"
+    ],
+    "trigger_offset_sec": -3.893,
+    "runtime_sec": 20.813
+  },
+  {
+    "event": "170208",
+    "search_mode": "blind",
+    "cache_key": "135fa255d3fab3e06b0ebe348fc389be8fad9f0033027d8d2e73ae0951aa30f4",
+    "reference_gps": 1170585583.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.01,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.405,
+    "runtime_sec": 22.288
+  },
+  {
+    "event": "170219",
+    "search_mode": "blind",
+    "cache_key": "8f9928ae20cf05a93bd0788edbc80cd4f65ac99c2df5a20a83b20c3999be26b6",
+    "reference_gps": 1171548267.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.10 < threshold 8.00",
+    "coherent_snr": 7.1,
+    "mc_det_est": 12.44,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1171548267.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1171548267.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -1.109,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.841,
+        "L1": 5.397
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.823
+  },
+  {
+    "event": "170405",
+    "search_mode": "blind",
+    "cache_key": "4699f0ecd1942e3634248bb434a82edd3f85144e949418127fb04ea5a57a0e5d",
+    "reference_gps": 1175425510.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.73 < threshold 8.00",
+    "coherent_snr": 6.73,
+    "mc_det_est": 7.77,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1175425511.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1175425510.7,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -9.339,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.479,
+        "L1": 5.115
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 22.164
+  },
+  {
+    "event": "170412",
+    "search_mode": "blind",
+    "cache_key": "49b1245b5b68ed87f14edc9b591b68ec2db08ec9d2c6b433958ae8626ecaafc4",
+    "reference_gps": 1176047817.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.93 < threshold 8.00",
+    "coherent_snr": 7.93,
+    "mc_det_est": 5.98,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1176047817.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1176047817.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 2.5,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 7.166,
+        "L1": 3.937
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 27.339
+  },
+  {
+    "event": "170423",
+    "search_mode": "blind",
+    "cache_key": "4327c32c4f8024a044f48d498c5b4cbba01ee3e22f44675d7759cc7415174c4c",
+    "reference_gps": 1176984663.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.65 < threshold 8.00",
+    "coherent_snr": 7.65,
+    "mc_det_est": 15.58,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1176984663.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1176984663.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 10.352,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 3.563,
+        "L1": 6.795
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 21.205
+  },
+  {
+    "event": "170616",
+    "search_mode": "blind",
+    "cache_key": "6aa409285bc977c208eb7808caeb10aa632cb0c001009d64d9275affee9f5af0",
+    "reference_gps": 1181677658.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.67 < threshold 8.00",
+    "coherent_snr": 6.67,
+    "mc_det_est": 9.36,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1181677659.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1181677658.8,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.077,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 6.234,
+        "L1": 2.643
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 19.615
+  },
+  {
+    "event": "170630",
+    "search_mode": "blind",
+    "cache_key": "8383e66a183f5c06bfdce7c253d6dbab5b09010a42a9604f03224c87d8d9e334",
+    "reference_gps": 1182874645.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.31 < threshold 8.00",
+    "coherent_snr": 6.31,
+    "mc_det_est": 13.78,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1182874646.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1182874645.8,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -7.467,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 6.032,
+        "L1": 2.443
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 19.291
+  },
+  {
+    "event": "170705",
+    "search_mode": "blind",
+    "cache_key": "d9ed41a0390474004551acd10ce937416faf3791454f29229c448fbb70b3be9b",
+    "reference_gps": 1183279534.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.81 < threshold 8.00",
+    "coherent_snr": 7.81,
+    "mc_det_est": 99.46,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1183279535.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1183279534.3,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -2.599,
+      "chi2_per_detector": {
+        "H1": 0.486,
+        "L1": 2.598
+      },
+      "pk_snr_per_detector": {
+        "H1": 2.03,
+        "L1": 7.551
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 18.763
+  },
+  {
+    "event": "170720",
+    "search_mode": "blind",
+    "cache_key": "ae1794f8c5b83e8cea51037fa4cf2bb2f4b309f8fb66d0d3b882c276be7948b2",
+    "reference_gps": 1184625889.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "SUSPECT_ARTIFACT",
+    "reason": "distance grid floor reached (raw dL_ML=26.1 Mpc, SNR=32.3); distance posterior is boundary-dominated",
+    "coherent_snr": 32.27,
+    "mc_det_est": 150.0,
+    "dl_ml_raw_mpc": 26.12,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1184625890.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1184625889.8,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 4.094,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.096,
+        "L1": 32.01
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 17.861
+  },
+  {
+    "event": "190924_232654",
+    "search_mode": "blind",
+    "cache_key": "e037a73ce5744e19e9d542b5e4605fadc9f6119de40c01d0869d4cfb9cda2cd2",
+    "reference_gps": 1253402833.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.98 < threshold 8.00",
+    "coherent_snr": 7.98,
+    "mc_det_est": 140.25,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1253402833.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1253402833.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 13.496,
+      "chi2_per_detector": {
+        "L1": 5.897,
+        "V1": 0.778
+      },
+      "pk_snr_per_detector": {
+        "L1": 7.831,
+        "V1": 1.555
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 18.439
+  },
+  {
+    "event": "191223_014159",
+    "search_mode": "blind",
+    "cache_key": "5bb3da1645aeeafcd5c8ad33fed292a88de9d651947822371f44f0677ebfa8c3",
+    "reference_gps": 1261100537.6,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.43,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -0.027,
+    "runtime_sec": 26.631
+  },
+  {
+    "event": "191225_215715",
+    "search_mode": "blind",
+    "cache_key": "c4c7c046da288ec57122fad66050821bddcc23089abaf074b709fd89d0fcc31c",
+    "reference_gps": 1261346253.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 19.79,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR"
+    ],
+    "trigger_offset_sec": -0.055,
+    "runtime_sec": 19.245
+  },
+  {
+    "event": "200114_020818",
+    "search_mode": "blind",
+    "cache_key": "073d0df37e2d9bef9db394466c657fe1edb6455eda1ed63a60a50302af362fdd",
+    "reference_gps": 1263002916.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.71,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 0.046,
+    "runtime_sec": 25.23
+  },
+  {
+    "event": "200121_031748",
+    "search_mode": "blind",
+    "cache_key": "2855850b27a8750530c51b86149dfa5916cfd6468375afc4f7467958ef4332db",
+    "reference_gps": 1263611886.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.2,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.034,
+    "runtime_sec": 18.39
+  },
+  {
+    "event": "200214_224526",
+    "search_mode": "blind",
+    "cache_key": "cadd774acb7b9772f81b9a9c48a00ce5a0c520742ffdbf2452691cb9ef80a8a5",
+    "reference_gps": 1265755544.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.74,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH"
+    ],
+    "trigger_offset_sec": 0.882,
+    "runtime_sec": 14.326
+  },
+  {
+    "event": "200219_201407",
+    "search_mode": "blind",
+    "cache_key": "96bc57d5d3baf567c82ad7fd341b30c17d7b52d87a40abe92bbe45e99d78edb9",
+    "reference_gps": 1266178465.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "GLITCH_CONTAMINATED",
+    "reason": "H1 glitch (SNR2_share=100.0%, chi2_r=150.92, kurt=27.4)",
+    "coherent_snr": 106.06,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1266178466.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1266178465.9,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.863,
+      "chi2_per_detector": {
+        "H1": 150.917,
+        "L1": 0.848,
+        "V1": 1.856
+      },
+      "pk_snr_per_detector": {
+        "H1": 106.82,
+        "L1": 1.542,
+        "V1": 1.185
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 27.379
+  },
+  {
+    "event": "GW150914",
+    "search_mode": "blind",
+    "cache_key": "12bbd3073571620049fd162f6da1b494ef311da041bac2111a8c0edd4bb0b939",
+    "reference_gps": 1126259462.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 23.81,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.007,
+    "runtime_sec": 18.418
+  },
+  {
+    "event": "GW170104",
+    "search_mode": "blind",
+    "cache_key": "0f8f096a0253390e8c514f39724443b72c43c8db095e3ed11f99d1e6ac71a5bd",
+    "reference_gps": 1167559936.6,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.83,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.004,
+    "runtime_sec": 20.715
+  },
+  {
+    "event": "GW170814",
+    "search_mode": "blind",
+    "cache_key": "1046d66cd48535d2dea624852a858a7fde02c39b0442f292c0aae3cd5ada4330",
+    "reference_gps": 1186741861.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 21.99,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE",
+      "ALPHA_FAR_FROM_UNITY_GR"
+    ],
+    "trigger_offset_sec": -5.75,
+    "runtime_sec": 18.146
+  },
+  {
+    "event": "GW170817",
+    "search_mode": "blind",
+    "cache_key": "15f4d980d516deb6fc5b66d0552295c82bb4bd1f534ab9155ddd89dcf9701e13",
+    "reference_gps": 1187008882.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "SUSPECT_ARTIFACT",
+    "reason": "Coherent SNR 599.5 > ceiling 60.0 (likely non-Gaussian artifact / pipeline saturation)",
+    "coherent_snr": 599.51,
+    "mc_det_est": 68.06,
+    "dl_ml_raw_mpc": 6.38,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1187008883.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1187008882.4,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -1.034,
+      "chi2_per_detector": {
+        "H1": 1.327,
+        "L1": 5597.179,
+        "V1": 6.985
+      },
+      "pk_snr_per_detector": {
+        "H1": 1.562,
+        "L1": 599.615,
+        "V1": 2.117
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 21.969
+  },
+  {
+    "event": "GW170823",
+    "search_mode": "blind",
+    "cache_key": "b11ccc565a29eb7a4072651fbb5b1376d46ad9d25122704b4f77a9da2f96290c",
+    "reference_gps": 1187529256.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.98,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.026,
+    "runtime_sec": 14.165
+  },
+  {
+    "event": "GW190403_051519",
+    "search_mode": "blind",
+    "cache_key": "d3682169dc92a778ddf4e0598bfdaf0de3a3e8e4f30046d13eba5abf2b40fc91",
+    "reference_gps": 1238303737.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.23,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.008,
+    "runtime_sec": 14.409
+  },
+  {
+    "event": "GW190425",
+    "search_mode": "blind",
+    "cache_key": "550b5e308db301b65cb61c8d7c30e4ce9bf150037c5c8bc6458a826f92339d05",
+    "reference_gps": 1240215503.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.73 < threshold 8.00",
+    "coherent_snr": 6.73,
+    "mc_det_est": 107.67,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1240215503.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1240215503.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -7.328,
+      "chi2_per_detector": {
+        "L1": 0.076,
+        "V1": 0.294
+      },
+      "pk_snr_per_detector": {
+        "L1": 3.735,
+        "V1": 5.644
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 14.323
+  },
+  {
+    "event": "GW190426_152155",
+    "search_mode": "blind",
+    "cache_key": "ca2f5cadb1ce8be8c0a6ad9ea562ddc02e0d80332ea4812ac1149ada11fad67a",
+    "reference_gps": 1240327333.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.38 < threshold 8.00",
+    "coherent_snr": 6.38,
+    "mc_det_est": 27.55,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1240327334.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1240327333.3,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -1.848,
+      "chi2_per_detector": {
+        "H1": 0.716,
+        "L1": 0.524,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.895,
+        "L1": 3.628,
+        "V1": 3.987
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 20.187
+  },
+  {
+    "event": "GW190426_190642",
+    "search_mode": "blind",
+    "cache_key": "e38ad88ccc25766ba8aa207ed401a404abd0a7bbf29ec04def0a0d444d12d039",
+    "reference_gps": 1240340820.6,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.04,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 0.025,
+    "runtime_sec": 19.288
+  },
+  {
+    "event": "GW190521",
+    "search_mode": "blind",
+    "cache_key": "8b7e77bd78c6d707553a00641c67a2a970068eca7c627de102560640d7834a79",
+    "reference_gps": 1242442967.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 13.5,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 0.006,
+    "runtime_sec": 26.357
+  },
+  {
+    "event": "GW190531_023648",
+    "search_mode": "blind",
+    "cache_key": "9d019156632009b11cb72fe0b33e9834ae6837fa7b793e0005d08b7607692de8",
+    "reference_gps": 1243305426.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.81,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -1.13,
+    "runtime_sec": 22.151
+  },
+  {
+    "event": "GW190620_030421",
+    "search_mode": "blind",
+    "cache_key": "b840c552354b7374f0b9fcf489ab0a05e2be51e4615b17e65731ec285c3f0ca2",
+    "reference_gps": 1245035079.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 16.51,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE"
+    ],
+    "trigger_offset_sec": 7.478,
+    "runtime_sec": 18.37
+  },
+  {
+    "event": "GW190630_185205",
+    "search_mode": "blind",
+    "cache_key": "100ca7f8a43f566e18e8cc1fd4a10961105b2b59601f1abfa34c4a16b535bba9",
+    "reference_gps": 1245955943.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 14.61,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.084,
+    "runtime_sec": 14.423
+  },
+  {
+    "event": "GW190701_203306",
+    "search_mode": "blind",
+    "cache_key": "e6bf2966b9c3dcb850e29f6e3ef497fa2c1a7f3939b76bff5f367b84f53640b0",
+    "reference_gps": 1246048404.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.42,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.062,
+    "runtime_sec": 27.831
+  },
+  {
+    "event": "GW190708_232457",
+    "search_mode": "blind",
+    "cache_key": "b01826f73c4c95b9073beaba3d78e91c57a298a3bbb0d8c0cd4547672191737d",
+    "reference_gps": 1246663515.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.53,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.096,
+    "runtime_sec": 17.156
+  },
+  {
+    "event": "GW190814",
+    "search_mode": "blind",
+    "cache_key": "7f0830c1453865e2ffe15dfa939b7b3123eef9b0efa5aaab103bf20ede25404e",
+    "reference_gps": 1249852257.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 21.94,
+    "quality_flags": [
+      "MC_LOW"
+    ],
+    "trigger_offset_sec": -0.009,
+    "runtime_sec": 34.63
+  },
+  {
+    "event": "GW190910_112807",
+    "search_mode": "blind",
+    "cache_key": "faa4546961fc80b365144865753ce3170657ba2b71c12cc22abf0d779eb4eb1b",
+    "reference_gps": 1252150105.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.61,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.024,
+    "runtime_sec": 18.228
+  },
+  {
+    "event": "GW190917_114630",
+    "search_mode": "blind",
+    "cache_key": "288ed8515f4060a7d64789262a176aa77161f73eef36775e6ee7ac04256a0e42",
+    "reference_gps": 1252756008.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.63 < threshold 8.00",
+    "coherent_snr": 6.63,
+    "mc_det_est": 7.89,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1252756008.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1252756008.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 5.819,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 3.725,
+        "L1": 3.656,
+        "V1": 5.648
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 29.226
+  },
+  {
+    "event": "GW190924_021846",
+    "search_mode": "blind",
+    "cache_key": "b42b8d1e102fc8e442089ef80a3b8572bbd5e28ec5aef7dd7436dd313582e311",
+    "reference_gps": 1253326744.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 26.21,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -3.942,
+    "runtime_sec": 25.478
+  },
+  {
+    "event": "GW190925_232845",
+    "search_mode": "blind",
+    "cache_key": "ebbacd4d11af33b20cc6fd4ea02407f31a0cd7baa0fe177169ac74af114babc2",
+    "reference_gps": 1253489343.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.84,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.013,
+    "runtime_sec": 14.663
+  },
+  {
+    "event": "GW191103_012549",
+    "search_mode": "blind",
+    "cache_key": "34d31d557e3feaa2841478092b80aeb8a7bf6346bfb60f5f6214a262ee100a25",
+    "reference_gps": 1256779567.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 14.96,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 3.169,
+    "runtime_sec": 19.102
+  },
+  {
+    "event": "GW191105_143521",
+    "search_mode": "blind",
+    "cache_key": "45ab7d183e3d1059844aff8c12dab2008cc45f717e68afe7bb45932d668f7545",
+    "reference_gps": 1256999739.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.05,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "TRIGGER_OFF_REFERENCE",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -6.26,
+    "runtime_sec": 25.247
+  },
+  {
+    "event": "GW191109_010717",
+    "search_mode": "blind",
+    "cache_key": "ecd8d8f8c90b1e3584238f18e01217690098c77b3abb894b241f1aeed50aac7d",
+    "reference_gps": 1257296855.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 15.36,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.003,
+    "runtime_sec": 18.098
+  },
+  {
+    "event": "GW191113_071753",
+    "search_mode": "blind",
+    "cache_key": "6bde00e0366cd441ebaaee784f84a3014d4773c0e9eb9ee66022357c9d7b3727",
+    "reference_gps": 1257664691.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.98,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "TRIGGER_OFF_REFERENCE",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 4.241,
+    "runtime_sec": 22.238
+  },
+  {
+    "event": "GW191118_212859",
+    "search_mode": "blind",
+    "cache_key": "ccf68af12351642810c2d96693fcf83b095a6f47c80f45c581937165abff236f",
+    "reference_gps": 1258147757.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.03,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH"
+    ],
+    "trigger_offset_sec": -0.859,
+    "runtime_sec": 19.111
+  },
+  {
+    "event": "GW191126_115259",
+    "search_mode": "blind",
+    "cache_key": "3e80d42b7739e7eb6c0d6f575a4a8e594448d76b63b11a7287a8e0aafe02395e",
+    "reference_gps": 1258804397.6,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.02,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.041,
+    "runtime_sec": 20.984
+  },
+  {
+    "event": "GW191127_050227",
+    "search_mode": "blind",
+    "cache_key": "123aabb71c1bcb1f75b603eb79672c6991be49f1cbf5d955a42fb9c052847b89",
+    "reference_gps": 1258866165.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.43,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.058,
+    "runtime_sec": 25.825
+  },
+  {
+    "event": "GW191129_134029",
+    "search_mode": "blind",
+    "cache_key": "a1a5a00b1c3cd3d4bdd351705ed71dfc9f51216117e06e18a76846d13eef9584",
+    "reference_gps": 1259070047.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.02,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.115,
+    "runtime_sec": 21.39
+  },
+  {
+    "event": "GW191204_110529",
+    "search_mode": "blind",
+    "cache_key": "b8e324f5467aad5b56d247c500dde8df9b8cada516a2f1e6b92838d5999779d2",
+    "reference_gps": 1259492747.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.47,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.043,
+    "runtime_sec": 17.087
+  },
+  {
+    "event": "GW191204_171526",
+    "search_mode": "blind",
+    "cache_key": "101a247b40e639fbe918efdf69c259d3239ef664d78763d23d6ae52b97c65339",
+    "reference_gps": 1259514944.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "GLITCH_CONTAMINATED",
+    "reason": "H1 glitch (SNR2_share=100.0%, chi2_r=5490.81, kurt=29.0)",
+    "coherent_snr": 2188.68,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1259514944.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1259514944.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -9.363,
+      "chi2_per_detector": {
+        "H1": 5490.806,
+        "L1": 0.633
+      },
+      "pk_snr_per_detector": {
+        "H1": 2188.683,
+        "L1": 2.084
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 19.456
+  },
+  {
+    "event": "GW191215_223052",
+    "search_mode": "blind",
+    "cache_key": "2baa3ce20c8d1c51c10bb60308bcbf27bd5085f776be3ea56ed256378a6c9838",
+    "reference_gps": 1260484270.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.69,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.048,
+    "runtime_sec": 19.357
+  },
+  {
+    "event": "GW191216_213338",
+    "search_mode": "blind",
+    "cache_key": "08f14f643e87d012d9a05d7ed22542eb1d80ef7309d54e9ee071c33671211be3",
+    "reference_gps": 1260567236.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 18.98,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.091,
+    "runtime_sec": 24.338
+  },
+  {
+    "event": "GW191219_163120",
+    "search_mode": "blind",
+    "cache_key": "1cf922dd7d04a5975f1e45456fcb7d559796a3ac730a1ebc527925b19d7776bf",
+    "reference_gps": 1260808298.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "SUSPECT_ARTIFACT",
+    "reason": "Coherent SNR 386.1 > ceiling 60.0 (likely non-Gaussian artifact / pipeline saturation)",
+    "coherent_snr": 386.11,
+    "mc_det_est": 109.69,
+    "dl_ml_raw_mpc": 9.46,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1260808299.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1260808298.4,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -6.369,
+      "chi2_per_detector": {
+        "H1": 210.481,
+        "L1": 1.0,
+        "V1": 0.062
+      },
+      "pk_snr_per_detector": {
+        "H1": 388.888,
+        "L1": 2.356,
+        "V1": 1.59
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 25.481
+  },
+  {
+    "event": "GW191222_033537",
+    "search_mode": "blind",
+    "cache_key": "b77d94f4fee9cc3f4ba150472d0bee71ee5dee844a8d96c442f88b9033ecfb27",
+    "reference_gps": 1261020955.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.53,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.003,
+    "runtime_sec": 18.227
+  },
+  {
+    "event": "GW191230_180458",
+    "search_mode": "blind",
+    "cache_key": "489cf1ea596c1ad6d97e619d28d07a7e0c0eca52a0b0ddf8056299d17dc6d7e2",
+    "reference_gps": 1261764316.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "GLITCH_CONTAMINATED",
+    "reason": "H1 glitch (SNR2_share=99.9%, chi2_r=302.04, kurt=65.8)",
+    "coherent_snr": 96.97,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1261764317.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1261764316.4,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -9.647,
+      "chi2_per_detector": {
+        "H1": 302.038,
+        "L1": 0.472,
+        "V1": 0.141
+      },
+      "pk_snr_per_detector": {
+        "H1": 97.39,
+        "L1": 2.211,
+        "V1": 1.651
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 25.047
+  },
+  {
+    "event": "GW200105_162426",
+    "search_mode": "blind",
+    "cache_key": "32b741d6bb93900cf00c99e6e7f9770fc4d57474229d9384d6ee5945c27b67d5",
+    "reference_gps": 1262276684.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.95 < threshold 8.00",
+    "coherent_snr": 7.95,
+    "mc_det_est": 15.15,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1262276684.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1262276684.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 4.442,
+      "chi2_per_detector": {
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "L1": 7.225,
+        "V1": 3.333
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 18.201
+  },
+  {
+    "event": "GW200112_155838",
+    "search_mode": "blind",
+    "cache_key": "c9385e79527a4b47a6a08abc9f4dd172455062fecce8417787ec35dbe6ea981c",
+    "reference_gps": 1262879936.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 17.88,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 0.105,
+    "runtime_sec": 13.437
+  },
+  {
+    "event": "GW200115_042309",
+    "search_mode": "blind",
+    "cache_key": "74058a1c077f4ed4b4ca346aecbbaf59c04a8592cd5493cad55d7fb167e22d9d",
+    "reference_gps": 1263097407.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.72 < threshold 8.00",
+    "coherent_snr": 6.72,
+    "mc_det_est": 5.37,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1263097408.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1263097407.7,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 11.438,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 3.495,
+        "L1": 4.226,
+        "V1": 4.974
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 24.478
+  },
+  {
+    "event": "GW200128_022011",
+    "search_mode": "blind",
+    "cache_key": "ed249dadcf9760e3e9f46eff2add1f29dd5d62845bcc2c80e372466cf3ce82fe",
+    "reference_gps": 1264213229.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.81,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.024,
+    "runtime_sec": 13.649
+  },
+  {
+    "event": "GW200129_065458",
+    "search_mode": "blind",
+    "cache_key": "a21ec0dda911a4dd51735921e51baa8fb59f2bcda662579766870f13770fffab",
+    "reference_gps": 1264316116.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 24.94,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.019,
+    "runtime_sec": 23.056
+  },
+  {
+    "event": "GW200201_203549",
+    "search_mode": "blind",
+    "cache_key": "a8397f81015db148bafa33617dc7a2e9b8569999efad132b476040650c04f06c",
+    "reference_gps": 1264624567.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.30 < threshold 8.00",
+    "coherent_snr": 6.3,
+    "mc_det_est": 7.97,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1264624567.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1264624567.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -10.298,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.364,
+        "L1": 2.741,
+        "V1": 4.316
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 36.132
+  },
+  {
+    "event": "GW200202_154313",
+    "search_mode": "blind",
+    "cache_key": "c74b1c8b52076c6d1066f121708a86ebd9e9b0a900bdd0c2c24a4f71d9358b80",
+    "reference_gps": 1264693411.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.24,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.06,
+    "runtime_sec": 28.693
+  },
+  {
+    "event": "GW200208_130117",
+    "search_mode": "blind",
+    "cache_key": "3f8a12df33ddf7e4e59c7a48c0e3620ba6207b2116dc45ac3d88dc0242324de8",
+    "reference_gps": 1265202095.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 20.74,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 4.903,
+    "runtime_sec": 25.05
+  },
+  {
+    "event": "GW200208_222617",
+    "search_mode": "blind",
+    "cache_key": "11889758e2fd118b9c0570aade262982dc8a5de84ead45bfe600291421075470",
+    "reference_gps": 1265235995.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.62 < threshold 8.00",
+    "coherent_snr": 7.62,
+    "mc_det_est": 26.24,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1265235996.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1265235995.9,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.056,
+      "chi2_per_detector": {
+        "H1": 0.198,
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.978,
+        "L1": 5.491,
+        "V1": 2.549
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 18.801
+  },
+  {
+    "event": "GW200209_085452",
+    "search_mode": "blind",
+    "cache_key": "a252674ccfb72621832f807a7c9d6d82e4805d5aeacfa6ba901ddea723da1373",
+    "reference_gps": 1265273710.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.91,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 0.086,
+    "runtime_sec": 25.663
+  },
+  {
+    "event": "GW200210_092254",
+    "search_mode": "blind",
+    "cache_key": "230bc1eaf4a348a51afa38b854ca8813afaf090745cf42d8c552ce50e959cc8d",
+    "reference_gps": 1265361792.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.68 < threshold 8.00",
+    "coherent_snr": 6.68,
+    "mc_det_est": 6.59,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1265361793.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1265361792.9,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -5.595,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.566,
+        "L1": 4.149,
+        "V1": 3.536
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 24.454
+  },
+  {
+    "event": "GW200216_220804",
+    "search_mode": "blind",
+    "cache_key": "1b35b3937a2cb5372f969b049e3670fc1f878868f3c0542379b2cf6043c3a912",
+    "reference_gps": 1265926102.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.29,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.076,
+    "runtime_sec": 25.484
+  },
+  {
+    "event": "GW200219_094415",
+    "search_mode": "blind",
+    "cache_key": "b295f14e6c2b8370cb01253d3fad6b64a228349a6a5250e2062f8ec7ad4c6fd5",
+    "reference_gps": 1266140673.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.08,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR"
+    ],
+    "trigger_offset_sec": 0.071,
+    "runtime_sec": 25.693
+  },
+  {
+    "event": "GW200220_061928",
+    "search_mode": "blind",
+    "cache_key": "cd9b79939cdb95f747c7ee50030d5fd277c8082a12f21fcf57b2850ba144dcef",
+    "reference_gps": 1266214786.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.77 < threshold 8.00",
+    "coherent_snr": 6.77,
+    "mc_det_est": 19.19,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1266214787.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1266214786.7,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 7.609,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 2.82,
+        "L1": 4.157,
+        "V1": 5.539
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 20.678
+  },
+  {
+    "event": "GW200220_124850",
+    "search_mode": "blind",
+    "cache_key": "90322c638895436cf2e91db59ad812a8f3266c97dba7cd89c7a600857f3ee112",
+    "reference_gps": 1266238148.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "SUSPECT_ARTIFACT",
+    "reason": "Coherent SNR 6852.1 > ceiling 60.0 (likely non-Gaussian artifact / pipeline saturation)",
+    "coherent_snr": 6852.11,
+    "mc_det_est": 150.0,
+    "dl_ml_raw_mpc": 0.17,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1266238149.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1266238148.1,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 5.195,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 6852.11,
+        "L1": 0.898
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 19.286
+  },
+  {
+    "event": "GW200224_222234",
+    "search_mode": "blind",
+    "cache_key": "079b86df762c0914b2150985ca746d168a33ab91fc27e2e69c6847f3a28c9ecf",
+    "reference_gps": 1266618172.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 17.47,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -0.022,
+    "runtime_sec": 20.271
+  },
+  {
+    "event": "GW200225_060421",
+    "search_mode": "blind",
+    "cache_key": "f1dcb17e97614d45dbb7de41a5fe64942d2c87e9a064e3de82af7d8f1c571dcb",
+    "reference_gps": 1266645879.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.25,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.112,
+    "runtime_sec": 26.458
+  },
+  {
+    "event": "GW200302_015811",
+    "search_mode": "blind",
+    "cache_key": "793cdf178970f7445204b8f533d0e68dafc126188f6be6f7088a355ccc41876a",
+    "reference_gps": 1267149509.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.31,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.025,
+    "runtime_sec": 20.338
+  },
+  {
+    "event": "GW200306_093714",
+    "search_mode": "blind",
+    "cache_key": "0a8d9a029c5dddbc6f4f55ba7271db7c22b27aacac70f9c7192a71308f6ef5f1",
+    "reference_gps": 1267522652.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.1,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.018,
+    "runtime_sec": 21.364
+  },
+  {
+    "event": "GW200308_173609",
+    "search_mode": "blind",
+    "cache_key": "f5b48bfd91b891689c920b0613065a60fea13a513feb4c81c3a231bea399578a",
+    "reference_gps": 1267724187.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "SUSPECT_ARTIFACT",
+    "reason": "Coherent SNR 136.2 > ceiling 60.0 (likely non-Gaussian artifact / pipeline saturation)",
+    "coherent_snr": 136.23,
+    "mc_det_est": 24.13,
+    "dl_ml_raw_mpc": 20.57,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1267724188.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1267724187.7,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 4.196,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 2.045,
+        "L1": 136.324,
+        "V1": 2.456
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 31.416
+  },
+  {
+    "event": "GW200311_103121",
+    "search_mode": "blind",
+    "cache_key": "3f791d686b966f7796c711959b25389fcb82fca1a79f1de7280ca90fdbe7bf0b",
+    "reference_gps": 1267957899.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.77 < threshold 8.00",
+    "coherent_snr": 6.77,
+    "mc_det_est": 9.89,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1267957900.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1267957899.7,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -10.706,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.594,
+        "L1": 4.232
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 27.686
+  },
+  {
+    "event": "GW200311_115853",
+    "search_mode": "blind",
+    "cache_key": "a905021ea2ed55fb088309c54c438c092a9f48573baf3fe89f02db02b783e8c9",
+    "reference_gps": 1267963151.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 16.73,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.077,
+    "runtime_sec": 29.033
+  },
+  {
+    "event": "GW200316_215756",
+    "search_mode": "blind",
+    "cache_key": "984065ec32c50c99f91689fad748edbf6242764c3161be0a4a5db0bf2130c8b7",
+    "reference_gps": 1268431094.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.25,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.043,
+    "runtime_sec": 38.695
+  },
+  {
+    "event": "GW200322_091133",
+    "search_mode": "blind",
+    "cache_key": "b5737db685de655e227cd4ab813ef5ab99a484fa656ebab5ebfde133e25c1936",
+    "reference_gps": 1268903511.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1",
+      "V1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.89 < threshold 8.00",
+    "coherent_snr": 7.89,
+    "mc_det_est": 16.14,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1268903512.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1268903511.3,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.029,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0,
+        "V1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.504,
+        "L1": 5.245,
+        "V1": 3.181
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 28.494
+  },
+  {
+    "event": "GW230517_044807",
+    "search_mode": "blind",
+    "cache_key": "ad8eba9500d99fe761216b33b5e286dbad20df04ca0874538e74718ac9606b23",
+    "reference_gps": 1368334105.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 13.06,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH"
+    ],
+    "trigger_offset_sec": -0.039,
+    "runtime_sec": 23.182
+  },
+  {
+    "event": "GW230518_125908",
+    "search_mode": "blind",
+    "cache_key": "ab89b0983a8cb5f7b70110ff4b1ef1dfec56804aae9155be7b4e7e594d668f1d",
+    "reference_gps": 1368449966.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.92 < threshold 8.00",
+    "coherent_snr": 6.92,
+    "mc_det_est": 11.33,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1368449966.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1368449966.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -12.735,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.336,
+        "L1": 5.647
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 31.723
+  },
+  {
+    "event": "GW230528_145129",
+    "search_mode": "blind",
+    "cache_key": "c0fcfe9b80de4be5a1c8fcd6fb51f74cd830a087115795b3580114f3892e5304",
+    "reference_gps": 1369320707.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.64,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -0.007,
+    "runtime_sec": 18.092
+  },
+  {
+    "event": "GW230601_224134",
+    "search_mode": "blind",
+    "cache_key": "4f3e41e8ce98ff6358785ecb09da63b6804037267c9596ab887eaa4f61811534",
+    "reference_gps": 1369694512.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 13.13,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.03,
+    "runtime_sec": 23.474
+  },
+  {
+    "event": "GW230603_174756",
+    "search_mode": "blind",
+    "cache_key": "18f5ab52871b441807f385e4505093b5376fdf1eb8367ad9fef58540d51d4306",
+    "reference_gps": 1369849694.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.29 < threshold 8.00",
+    "coherent_snr": 7.29,
+    "mc_det_est": 32.49,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1369849694.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1369849694.9,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.02,
+      "chi2_per_detector": {
+        "H1": 0.277,
+        "L1": 1.707
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.121,
+        "L1": 5.211
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 23.47
+  },
+  {
+    "event": "GW230605_065343",
+    "search_mode": "blind",
+    "cache_key": "69b80b08847eb855fb16b870ab7e0a82ea42f540f903d6959399a95416ea4735",
+    "reference_gps": 1369983241.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.54,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.021,
+    "runtime_sec": 27.227
+  },
+  {
+    "event": "GW230606_004305",
+    "search_mode": "blind",
+    "cache_key": "bf728e811641dff137002dfb5050340e4bd97cd808aa6e9b8892837cdf56d8c7",
+    "reference_gps": 1370047403.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.48,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.002,
+    "runtime_sec": 25.496
+  },
+  {
+    "event": "GW230606_024545",
+    "search_mode": "blind",
+    "cache_key": "4122d6cee69a8378c7dbae4f7391615ab664d54b078473e2b2002a92ffc8cab7",
+    "reference_gps": 1370054763.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.73 < threshold 8.00",
+    "coherent_snr": 7.73,
+    "mc_det_est": 33.26,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1370054763.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1370054763.5,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.043,
+      "chi2_per_detector": {
+        "H1": 0.574,
+        "L1": 0.067
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.227,
+        "L1": 5.705
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 24.33
+  },
+  {
+    "event": "GW230606_065320",
+    "search_mode": "blind",
+    "cache_key": "644c1ac73604f4035e2e5a3216dc57916f3b646f6e6abc4f8a58d2f2d2affd31",
+    "reference_gps": 1370069618.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 16.1,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.004,
+    "runtime_sec": 23.922
+  },
+  {
+    "event": "GW230608_205047",
+    "search_mode": "blind",
+    "cache_key": "d752ff194f2cb1132d4924f1a85ef7d97b8c69352973bdfdfcdbf89fee653ee3",
+    "reference_gps": 1370292665.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "GLITCH_CONTAMINATED",
+    "reason": "H1 glitch (SNR2_share=100.0%, chi2_r=352353.43, kurt=36.3)",
+    "coherent_snr": 5500.91,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1370292665.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1370292665.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -13.21,
+      "chi2_per_detector": {
+        "H1": 352353.428,
+        "L1": 0.073
+      },
+      "pk_snr_per_detector": {
+        "H1": 5500.914,
+        "L1": 2.429
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 24.51
+  },
+  {
+    "event": "GW230609_010824",
+    "search_mode": "blind",
+    "cache_key": "7d6e08b5733d9f4c2b943fa5717904ca7a79f08e750134e0cb7e5fc15ee3bb35",
+    "reference_gps": 1370308122.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.97 < threshold 8.00",
+    "coherent_snr": 7.97,
+    "mc_det_est": 36.5,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1370308122.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1370308122.4,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.001,
+      "chi2_per_detector": {
+        "H1": 0.036,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.253,
+        "L1": 5.995
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 24.446
+  },
+  {
+    "event": "GW230609_064958",
+    "search_mode": "blind",
+    "cache_key": "794689d4a13beb56d953dadc7eacc03d694c39d0000dcd2f43a7bb1dac264346",
+    "reference_gps": 1370328616.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.79,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.047,
+    "runtime_sec": 24.386
+  },
+  {
+    "event": "GW230610_061439",
+    "search_mode": "blind",
+    "cache_key": "d29c742f00bd9e4b077b3c8289ede97b3dbeaa0e882498c246e7931ac8e565ea",
+    "reference_gps": 1370412897.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "SUSPECT_ARTIFACT",
+    "reason": "Coherent SNR 3584.4 > ceiling 60.0 (likely non-Gaussian artifact / pipeline saturation)",
+    "coherent_snr": 3584.4,
+    "mc_det_est": 118.9,
+    "dl_ml_raw_mpc": 2.14,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1370412897.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1370412897.4,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 1.601,
+      "chi2_per_detector": {
+        "H1": 1.147,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 1.507,
+        "L1": 3584.405
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 24.151
+  },
+  {
+    "event": "GW230615_160825",
+    "search_mode": "blind",
+    "cache_key": "a8679daa988aadddc70df1bf809b53c002728d9b859ef9620712e5e7f9d5acfe",
+    "reference_gps": 1370880524.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.50 < threshold 8.00",
+    "coherent_snr": 7.5,
+    "mc_det_est": 137.81,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1370880524.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1370880524.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 12.476,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 7.392,
+        "L1": 1.355
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 21.163
+  },
+  {
+    "event": "GW230618_102550",
+    "search_mode": "blind",
+    "cache_key": "1aed50f124a9d8348339d43c0989c0b91005917c67e39d3803e7463487a65475",
+    "reference_gps": 1371119168.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.59 < threshold 8.00",
+    "coherent_snr": 7.59,
+    "mc_det_est": 75.21,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1371119168.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1371119168.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.001,
+      "chi2_per_detector": {
+        "H1": 0.413,
+        "L1": 1.284
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.313,
+        "L1": 6.261
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.321
+  },
+  {
+    "event": "GW230624_113103",
+    "search_mode": "blind",
+    "cache_key": "ad0746e17274a43fb7bf3591129fc7db930d39abdbf6be0b4724c56aba2c16f1",
+    "reference_gps": 1371641481.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.31,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.028,
+    "runtime_sec": 17.743
+  },
+  {
+    "event": "GW230625_211655",
+    "search_mode": "blind",
+    "cache_key": "1e4e385beff789194031b071f6e879af907da172075d65824705e739add64f8d",
+    "reference_gps": 1371763033.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.33 < threshold 8.00",
+    "coherent_snr": 7.33,
+    "mc_det_est": 49.08,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1371763033.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1371763033.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.026,
+      "chi2_per_detector": {
+        "H1": 1.656,
+        "L1": 2.11
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.521,
+        "L1": 4.831
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 16.999
+  },
+  {
+    "event": "GW230627_015337",
+    "search_mode": "blind",
+    "cache_key": "170b20e5352f56ac0a367f0e67025a814c885e811195764d3edad0822945a1e8",
+    "reference_gps": 1371866035.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 28.14,
+    "quality_flags": [
+      "MC_LOW"
+    ],
+    "trigger_offset_sec": 0.034,
+    "runtime_sec": 22.349
+  },
+  {
+    "event": "GW230628_231200",
+    "search_mode": "blind",
+    "cache_key": "7b5e6329afbecaee1059da1de931f6fd25af9639f630c300c7c830d772c53b6c",
+    "reference_gps": 1372029138.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 15.49,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.032,
+    "runtime_sec": 20.293
+  },
+  {
+    "event": "GW230630_070659",
+    "search_mode": "blind",
+    "cache_key": "12a9e69f6da3a6048b621e7e3e57b46dace1ab6dcc4f828151cce5dea025ade8",
+    "reference_gps": 1372144037.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.06,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -0.018,
+    "runtime_sec": 23.055
+  },
+  {
+    "event": "GW230630_125806",
+    "search_mode": "blind",
+    "cache_key": "38ba9c1324a98ae18d2b5ad71aa822632a5b5d98afa797393368e3a003c68df8",
+    "reference_gps": 1372165104.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.68 < threshold 8.00",
+    "coherent_snr": 7.68,
+    "mc_det_est": 64.36,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1372165104.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1372165104.9,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.006,
+      "chi2_per_detector": {
+        "H1": 3.032,
+        "L1": 0.495
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.325,
+        "L1": 6.357
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.105
+  },
+  {
+    "event": "GW230630_234532",
+    "search_mode": "blind",
+    "cache_key": "07c17ecfc03872eb568cd521f7a7d3758727ee73e0c02908f94bc985f8bf8158",
+    "reference_gps": 1372203950.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 14.73,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE"
+    ],
+    "trigger_offset_sec": 11.157,
+    "runtime_sec": 23.104
+  },
+  {
+    "event": "GW230702_162025",
+    "search_mode": "blind",
+    "cache_key": "0e38cb7eb1a37f819e877a536c469662ba6b22b45d88e4213b56b80ce5755962",
+    "reference_gps": 1372350043.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.44,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -0.055,
+    "runtime_sec": 17.184
+  },
+  {
+    "event": "GW230702_185453",
+    "search_mode": "blind",
+    "cache_key": "f47c2ad664509fa6ff14eebbdaf6dee0b8962b86d07cd4ae6903fe7c0bf2ff7a",
+    "reference_gps": 1372359311.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.16,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.001,
+    "runtime_sec": 20.546
+  },
+  {
+    "event": "GW230704_021211",
+    "search_mode": "blind",
+    "cache_key": "5cfe7a312e545dc7ffd2aacf0d4a3cfe62f15457bf04df529cddbc88eb80ea74",
+    "reference_gps": 1372471949.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.27,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.002,
+    "runtime_sec": 23.746
+  },
+  {
+    "event": "GW230704_212616",
+    "search_mode": "blind",
+    "cache_key": "f87215d8d9117a582fc75a87615133af505032a8bbc89f0cd148f10482f1ab1d",
+    "reference_gps": 1372541194.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.69 < threshold 8.00",
+    "coherent_snr": 7.69,
+    "mc_det_est": 20.58,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1372541194.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1372541194.7,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.064,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 3.906,
+        "L1": 6.729
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 22.971
+  },
+  {
+    "event": "GW230706_104333",
+    "search_mode": "blind",
+    "cache_key": "7ffcf52cfb4f5beaa6d34d61ff60d7ac3b0e3e159ef6cc10ba19f9c9d461a4ca",
+    "reference_gps": 1372675431.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.49,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.04,
+    "runtime_sec": 17.55
+  },
+  {
+    "event": "GW230707_124047",
+    "search_mode": "blind",
+    "cache_key": "7b25ae6d8a38700652e8fd9fdcadf7b767454f7591afe29f0b23d0254931f130",
+    "reference_gps": 1372768865.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.26,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.06,
+    "runtime_sec": 23.009
+  },
+  {
+    "event": "GW230708_053705",
+    "search_mode": "blind",
+    "cache_key": "76042753e1862c9a53c41c19cc426efdc0b02cf22fd18e93f6fcaed32fc8bd7a",
+    "reference_gps": 1372829843.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.57,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.031,
+    "runtime_sec": 23.686
+  },
+  {
+    "event": "GW230708_071859",
+    "search_mode": "blind",
+    "cache_key": "ec7e14a8ed665614c9faf5379e5e56c65677b941394c810b817a8c537d0da381",
+    "reference_gps": 1372835957.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.74 < threshold 8.00",
+    "coherent_snr": 7.74,
+    "mc_det_est": 43.46,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1372835957.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1372835957.4,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.043,
+      "chi2_per_detector": {
+        "H1": 1.21,
+        "L1": 0.832
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.572,
+        "L1": 5.382
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 23.751
+  },
+  {
+    "event": "GW230708_230935",
+    "search_mode": "blind",
+    "cache_key": "e1655b9d6999a23869c78d79bf0f8bbc920f4466df2e39f6cc24d7c7dc3da7cb",
+    "reference_gps": 1372892993.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.73,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.046,
+    "runtime_sec": 17.57
+  },
+  {
+    "event": "GW230709_063445",
+    "search_mode": "blind",
+    "cache_key": "96fad90af681c18e3b2ed3434fad2e4e3efe6403f4b33f89e3e2ebe4f7c9e250",
+    "reference_gps": 1372919703.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.38 < threshold 8.00",
+    "coherent_snr": 7.38,
+    "mc_det_est": 14.78,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1372919703.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1372919703.1,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 11.45,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.652,
+        "L1": 5.762
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 29.481
+  },
+  {
+    "event": "GW230709_122727",
+    "search_mode": "blind",
+    "cache_key": "0220c586a20187912c46b58e1917371b3cc75ad8deab8339d9a06bae61e6e969",
+    "reference_gps": 1372940865.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "L1"
+    ],
+    "status": "SINGLE_DETECTOR",
+    "reason": "Only 1 detector (L1) active; triangulation & cross-detector residual null check impossible.",
+    "reference": {
+      "single_det_snr": 6.47,
+      "single_det_mc_det_msun": 75.86
+    },
+    "runtime_sec": 14.37
+  },
+  {
+    "event": "GW230712_090405",
+    "search_mode": "blind",
+    "cache_key": "554d447de2a2c959c9d434591da44bba98ede89f264bc78898ed361aef50612c",
+    "reference_gps": 1373187863.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.07,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 0.031,
+    "runtime_sec": 20.622
+  },
+  {
+    "event": "GW230717_102139",
+    "search_mode": "blind",
+    "cache_key": "93ffce64674287c4c570179ddbab64907549c4386218d0216c0854ce85d02534",
+    "reference_gps": 1373624517.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.67 < threshold 8.00",
+    "coherent_snr": 7.67,
+    "mc_det_est": 30.15,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1373624517.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1373624517.1,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.028,
+      "chi2_per_detector": {
+        "H1": 0.219,
+        "L1": 0.211
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.774,
+        "L1": 6.04
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 20.446
+  },
+  {
+    "event": "GW230721_222634",
+    "search_mode": "blind",
+    "cache_key": "962b5c3b4253073b4f1b1458db5788e3379b48e09eb1b0de520a8c490b4097a5",
+    "reference_gps": 1374013612.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.83,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -0.006,
+    "runtime_sec": 17.077
+  },
+  {
+    "event": "GW230723_084820",
+    "search_mode": "blind",
+    "cache_key": "c391bd7758be4a2d5e5f18ae1762575f23d38e3c9a71bec71cc30c3148784049",
+    "reference_gps": 1374137318.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.62,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "TRIGGER_OFF_REFERENCE",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 3.286,
+    "runtime_sec": 23.184
+  },
+  {
+    "event": "GW230723_101834",
+    "search_mode": "blind",
+    "cache_key": "c1f611d2cf1571e70289cf522df7f01c6548210c7687693bea67098e1aea56e4",
+    "reference_gps": 1374142732.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.52,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.034,
+    "runtime_sec": 20.99
+  },
+  {
+    "event": "GW230728_083628",
+    "search_mode": "blind",
+    "cache_key": "65a8259a90895dc24e33a74b979a939e8703142e5b5055690d8bf3f85fd3ac00",
+    "reference_gps": 1374568606.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 15.3,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR"
+    ],
+    "trigger_offset_sec": -0.045,
+    "runtime_sec": 22.936
+  },
+  {
+    "event": "GW230729_082317",
+    "search_mode": "blind",
+    "cache_key": "a0835bb07aa54969c6c08f16a7df5e17e69253f2d0205c50fbc918cdd306d1b1",
+    "reference_gps": 1374654215.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.16,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "TRIGGER_OFF_REFERENCE",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -2.762,
+    "runtime_sec": 23.473
+  },
+  {
+    "event": "GW230731_215307",
+    "search_mode": "blind",
+    "cache_key": "6844c0b5f05ddb9e37fb1dc90707384b9e6e747cbfb36914d218e10cfea75efa",
+    "reference_gps": 1374875605.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1"
+    ],
+    "status": "SINGLE_DETECTOR",
+    "reason": "Only 1 detector (H1) active; triangulation & cross-detector residual null check impossible.",
+    "reference": {
+      "single_det_snr": 7.98,
+      "single_det_mc_det_msun": 9.46
+    },
+    "runtime_sec": 14.655
+  },
+  {
+    "event": "GW230803_033412",
+    "search_mode": "blind",
+    "cache_key": "16c0d2073fd45380933aa4122a9ccc5743d5ce891146faf58f6230ddbaefe7b6",
+    "reference_gps": 1375068870.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.85 < threshold 8.00",
+    "coherent_snr": 7.85,
+    "mc_det_est": 49.4,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1375068870.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1375068870.4,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.024,
+      "chi2_per_detector": {
+        "H1": 1.515,
+        "L1": 0.247
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.872,
+        "L1": 5.218
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 21.275
+  },
+  {
+    "event": "GW230805_034249",
+    "search_mode": "blind",
+    "cache_key": "695952b3526bef62281937653fa28c521f017a88eb852b03772c6dcda6f1fab0",
+    "reference_gps": 1375242188.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.91,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.052,
+    "runtime_sec": 23.792
+  },
+  {
+    "event": "GW230806_204041",
+    "search_mode": "blind",
+    "cache_key": "81ee0a2b8311d7dee8bb072355faf9d2aa833e97996b0ac6d64f1e392940352d",
+    "reference_gps": 1375389659.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.79,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.041,
+    "runtime_sec": 18.093
+  },
+  {
+    "event": "GW230807_205045",
+    "search_mode": "blind",
+    "cache_key": "5d1e0bde2a1b5756fbaf7545f1148aee6bc307e90a8f0e5608c560b2e15afbac",
+    "reference_gps": 1375476663.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.01,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE"
+    ],
+    "trigger_offset_sec": 4.006,
+    "runtime_sec": 23.119
+  },
+  {
+    "event": "GW230811_032116",
+    "search_mode": "blind",
+    "cache_key": "863de6a8d6445c1dafc547e03d49ecc5009eb4caf4110f5ba6fb22f38f7a125b",
+    "reference_gps": 1375759294.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.87,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.035,
+    "runtime_sec": 16.325
+  },
+  {
+    "event": "GW230814_061920",
+    "search_mode": "blind",
+    "cache_key": "100360e3f11ebd04c8d34a344677ff6efcab2deeba3f3bf2889c09f37ff4f434",
+    "reference_gps": 1376029178.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.91,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.045,
+    "runtime_sec": 17.417
+  },
+  {
+    "event": "GW230817_212349",
+    "search_mode": "blind",
+    "cache_key": "279db84a6b761e742f4d6c91eeddb4eda981a78a75df83dab05c7fcfd8277957",
+    "reference_gps": 1376342647.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.73 < threshold 8.00",
+    "coherent_snr": 7.73,
+    "mc_det_est": 37.09,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1376342647.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1376342647.1,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.039,
+      "chi2_per_detector": {
+        "H1": 1.107,
+        "L1": 0.083
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.796,
+        "L1": 5.12
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.519
+  },
+  {
+    "event": "GW230819_171910",
+    "search_mode": "blind",
+    "cache_key": "18c93113939500ecb1508bc27ea6f21a70a0b8824ec61c4ac294a8bbe8b955eb",
+    "reference_gps": 1376500768.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.08,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.062,
+    "runtime_sec": 21.893
+  },
+  {
+    "event": "GW230820_212515",
+    "search_mode": "blind",
+    "cache_key": "cbd6820529edc7d20fb45dee94843afd81fc15fa58e03ae02a9852161d488f15",
+    "reference_gps": 1376601934.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.57,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.058,
+    "runtime_sec": 16.572
+  },
+  {
+    "event": "GW230822_230337",
+    "search_mode": "blind",
+    "cache_key": "bb4e440431c5ea451862d5c0131fcabfd9febb1abd0456a27fcb0efbb996ec4d",
+    "reference_gps": 1376780635.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.19,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.023,
+    "runtime_sec": 16.668
+  },
+  {
+    "event": "GW230823_142524",
+    "search_mode": "blind",
+    "cache_key": "5f105b1558bf21553433ac4f71b614a6170206c62892665c20890587f9c8f548",
+    "reference_gps": 1376835942.6,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.82,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.038,
+    "runtime_sec": 23.645
+  },
+  {
+    "event": "GW230824_033047",
+    "search_mode": "blind",
+    "cache_key": "659e414e9d693bc2cf16bac970b0faa182508732b01fec3ed347d98cb1e9117c",
+    "reference_gps": 1376883065.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.06,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.021,
+    "runtime_sec": 23.105
+  },
+  {
+    "event": "GW230824_135331",
+    "search_mode": "blind",
+    "cache_key": "9d5a8e9296cfc8b1e3a510176adde590e45c7cc7499f1107f5907c97eafdaa84",
+    "reference_gps": 1376920429.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.11,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": -0.014,
+    "runtime_sec": 23.391
+  },
+  {
+    "event": "GW230825_041334",
+    "search_mode": "blind",
+    "cache_key": "d21de3602d04dd359841ff424befaeddc01572bbe69bc6d98ade7f7302c12144",
+    "reference_gps": 1376972032.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.11,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.027,
+    "runtime_sec": 17.861
+  },
+  {
+    "event": "GW230830_064744",
+    "search_mode": "blind",
+    "cache_key": "36bc177056056cb9ffeb2722fdc17339c670992679bd4e47caa75b59fbcb75a2",
+    "reference_gps": 1377413282.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.52 < threshold 8.00",
+    "coherent_snr": 7.52,
+    "mc_det_est": 25.43,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1377413282.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1377413282.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.002,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 6.259,
+        "L1": 4.195
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.696
+  },
+  {
+    "event": "GW230831_015414",
+    "search_mode": "blind",
+    "cache_key": "375a2aae158aeff0698fb41e38eef81435a4ab7ef0730d78218e53477f3f1b27",
+    "reference_gps": 1377482072.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.89 < threshold 8.00",
+    "coherent_snr": 7.89,
+    "mc_det_est": 42.6,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1377482072.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1377482072.1,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.059,
+      "chi2_per_detector": {
+        "H1": 0.066,
+        "L1": 0.739
+      },
+      "pk_snr_per_detector": {
+        "H1": 6.158,
+        "L1": 4.992
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 20.147
+  },
+  {
+    "event": "GW230831_134621",
+    "search_mode": "blind",
+    "cache_key": "6b1bc0b1ad2a2eb30bd9fb5e533919e370b8fd9e1db81f648ccd4854fac415f3",
+    "reference_gps": 1377524799.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.04,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.041,
+    "runtime_sec": 21.25
+  },
+  {
+    "event": "GW230902_122814",
+    "search_mode": "blind",
+    "cache_key": "2910e3116bc41a6b33be709b73f913b5e7d38a7647b00d16419aa476e0d20d9e",
+    "reference_gps": 1377692912.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.82 < threshold 8.00",
+    "coherent_snr": 7.82,
+    "mc_det_est": 41.23,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1377692912.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1377692912.9,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.069,
+      "chi2_per_detector": {
+        "H1": 0.179,
+        "L1": 1.34
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.462,
+        "L1": 5.673
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 16.092
+  },
+  {
+    "event": "GW230902_150325",
+    "search_mode": "blind",
+    "cache_key": "7789c79797e6419c93fae918ea305a9b1fe0bd9e23b15314a8f4cdd7c5123951",
+    "reference_gps": 1377702223.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.78 < threshold 8.00",
+    "coherent_snr": 6.78,
+    "mc_det_est": 129.04,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1377702223.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1377702223.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.051,
+      "chi2_per_detector": {
+        "H1": 1.69,
+        "L1": 0.416
+      },
+      "pk_snr_per_detector": {
+        "H1": 3.633,
+        "L1": 5.749
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 15.578
+  },
+  {
+    "event": "GW230902_172430",
+    "search_mode": "blind",
+    "cache_key": "8ca9ef462aa5ab3c3680250cdc324dd8ca86b63b431143fea957186109274260",
+    "reference_gps": 1377710688.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.08,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.059,
+    "runtime_sec": 29.417
+  },
+  {
+    "event": "GW230902_224555",
+    "search_mode": "blind",
+    "cache_key": "6087237b5f2bde133467a4760b8b3e30a9d455f38b3b275dab61e5f2529b4735",
+    "reference_gps": 1377729973.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.70 < threshold 8.00",
+    "coherent_snr": 6.7,
+    "mc_det_est": 22.99,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1377729973.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1377729973.7,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 9.001,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.664,
+        "L1": 4.995
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 16.678
+  },
+  {
+    "event": "GW230904_051013",
+    "search_mode": "blind",
+    "cache_key": "e661a185cc6fac517f00a33eb9690cd9f8917638248d83c82ba7866fa29381d9",
+    "reference_gps": 1377839431.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.24,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.041,
+    "runtime_sec": 31.61
+  },
+  {
+    "event": "GW230904_152545",
+    "search_mode": "blind",
+    "cache_key": "0d910a89b55099222de458b62d77a99a24c42ab8a7ec75c1a9d2d37317461476",
+    "reference_gps": 1377876363.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.78 < threshold 8.00",
+    "coherent_snr": 6.78,
+    "mc_det_est": 22.99,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1377876363.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1377876363.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -11.263,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.981,
+        "L1": 3.398
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 23.316
+  },
+  {
+    "event": "GW230914_111401",
+    "search_mode": "blind",
+    "cache_key": "99f98be7b7647ff51abf338eeaa6adcda15c7e0b22c0a16c716e5412f0f2e233",
+    "reference_gps": 1378725259.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 15.59,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.026,
+    "runtime_sec": 17.132
+  },
+  {
+    "event": "GW230919_215712",
+    "search_mode": "blind",
+    "cache_key": "e9d47910e82e0d7fe6d18b57d90e7d582d0dddd4fa95b871707f30c569aac7b7",
+    "reference_gps": 1379195850.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 16.32,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.005,
+    "runtime_sec": 17.89
+  },
+  {
+    "event": "GW230920_064709",
+    "search_mode": "blind",
+    "cache_key": "a5e1c3207b95d8002bd98805eea7291d0743887865bf4e98fc447e62894b7eb5",
+    "reference_gps": 1379227647.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.62 < threshold 8.00",
+    "coherent_snr": 6.62,
+    "mc_det_est": 14.57,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1379227647.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1379227647.3,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 3.176,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.566,
+        "L1": 3.855
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 31.277
+  },
+  {
+    "event": "GW230920_071124",
+    "search_mode": "blind",
+    "cache_key": "5528a6832a31155ad3ca7befbf3b572b26ca41aa4a02dcef0bcd6839b724dd8a",
+    "reference_gps": 1379229102.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.82,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.028,
+    "runtime_sec": 17.373
+  },
+  {
+    "event": "GW230922_020344",
+    "search_mode": "blind",
+    "cache_key": "aaccb31c21f73fe8defdb0f0d922f63d66012e3b6c42e1eb786bef8260869322",
+    "reference_gps": 1379383442.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.24,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.019,
+    "runtime_sec": 20.131
+  },
+  {
+    "event": "GW230922_040658",
+    "search_mode": "blind",
+    "cache_key": "1924e61800a138ff754878b851cf2d0e9ae4bd2e240cc86c02b760f5953e3744",
+    "reference_gps": 1379390836.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.86,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.021,
+    "runtime_sec": 17.457
+  },
+  {
+    "event": "GW230924_124453",
+    "search_mode": "blind",
+    "cache_key": "4991b5598be55c3f4e79c5865e40932d3455e0bace270f96c8057cbe3dae2c18",
+    "reference_gps": 1379594711.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 13.1,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.045,
+    "runtime_sec": 20.153
+  },
+  {
+    "event": "GW230925_143957",
+    "search_mode": "blind",
+    "cache_key": "92dc27c34c1d0020e90db78b8d733a655e37d49c39ddd15a1562a8924d694e8d",
+    "reference_gps": 1379688015.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.49 < threshold 8.00",
+    "coherent_snr": 7.49,
+    "mc_det_est": 75.72,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1379688015.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1379688015.5,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.049,
+      "chi2_per_detector": {
+        "H1": 4.87,
+        "L1": 0.341
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.954,
+        "L1": 5.62
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 22.991
+  },
+  {
+    "event": "GW230927_043729",
+    "search_mode": "blind",
+    "cache_key": "5d275bf7a5a08719906d80feebbd861d4b8e7428b89b167a81242c39f5bde20b",
+    "reference_gps": 1379824667.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.18,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.009,
+    "runtime_sec": 17.724
+  },
+  {
+    "event": "GW230927_153832",
+    "search_mode": "blind",
+    "cache_key": "09474985a28cc8a37d672e24874af68502103046a3f9b97b3ad333c05b5f0d71",
+    "reference_gps": 1379864330.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 19.23,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.024,
+    "runtime_sec": 20.534
+  },
+  {
+    "event": "GW230928_215827",
+    "search_mode": "blind",
+    "cache_key": "689aa6a21356b6766b365501649d17b3bea7b3291e9623eafb33bd11c081a1d6",
+    "reference_gps": 1379973525.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.92,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.029,
+    "runtime_sec": 18.009
+  },
+  {
+    "event": "GW230930_110730",
+    "search_mode": "blind",
+    "cache_key": "eafda23a691d116bf0af1bfeb1bc8f4581fbd7e1c8b80290c4c7c676296ec847",
+    "reference_gps": 1380107268.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.31,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.015,
+    "runtime_sec": 21.606
+  },
+  {
+    "event": "GW231001_140220",
+    "search_mode": "blind",
+    "cache_key": "0f289d1036f4a1ef309a9eb8fab8c56418e84e989967317a237db3f0a1139b52",
+    "reference_gps": 1380204158.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.2,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.002,
+    "runtime_sec": 18.083
+  },
+  {
+    "event": "GW231002_143916",
+    "search_mode": "blind",
+    "cache_key": "dc0cbe20e0ccd3d3e95506a2f507c5e6d18df84436bc35be24e13b6835bcb2c8",
+    "reference_gps": 1380292774.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.87,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.023,
+    "runtime_sec": 18.06
+  },
+  {
+    "event": "GW231004_232346",
+    "search_mode": "blind",
+    "cache_key": "73e498359a569327b9ca3f0390d5dcaa15034e76dedd390c8c263d04b7798dbb",
+    "reference_gps": 1380497044.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.46,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.007,
+    "runtime_sec": 24.335
+  },
+  {
+    "event": "GW231005_021030",
+    "search_mode": "blind",
+    "cache_key": "ea7013532cd038d4bddb19e66385266a26921b325ae48f50ac5c2caedf331ca2",
+    "reference_gps": 1380507049.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.56,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH"
+    ],
+    "trigger_offset_sec": -0.031,
+    "runtime_sec": 25.42
+  },
+  {
+    "event": "GW231005_091549",
+    "search_mode": "blind",
+    "cache_key": "e72a29eac218c8808fb7bf463dcb9b5c1b9f50f0c91a55a8c0f2584dfe577728",
+    "reference_gps": 1380532567.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.31,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.018,
+    "runtime_sec": 24.413
+  },
+  {
+    "event": "GW231005_144455",
+    "search_mode": "blind",
+    "cache_key": "6932a945621dfb515386c608d0d7e61ab5fe3a049842ccdb1146217a19837992",
+    "reference_gps": 1380552313.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.01,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.01,
+    "runtime_sec": 24.344
+  },
+  {
+    "event": "GW231007_134720",
+    "search_mode": "blind",
+    "cache_key": "179ecce8afe4f7ddc388a26aa3ea5987d46e915081702a791fdbc9d2c297fc83",
+    "reference_gps": 1380721658.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.33 < threshold 8.00",
+    "coherent_snr": 7.33,
+    "mc_det_est": 30.39,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1380721658.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1380721658.8,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.001,
+      "chi2_per_detector": {
+        "H1": 0.358,
+        "L1": 0.047
+      },
+      "pk_snr_per_detector": {
+        "H1": 3.477,
+        "L1": 6.46
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 18.066
+  },
+  {
+    "event": "GW231008_142521",
+    "search_mode": "blind",
+    "cache_key": "92e9cb574405144cdb0d7b90ef188ca40da6d1a158786e27a3a6bd991b3f75b2",
+    "reference_gps": 1380810339.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.65,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.017,
+    "runtime_sec": 24.168
+  },
+  {
+    "event": "GW231013_135504",
+    "search_mode": "blind",
+    "cache_key": "14d0683df995427a1ddb49a0f86fbd038fbd140d0a2f90060efd2d1f6f4f0807",
+    "reference_gps": 1381240522.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.67,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "TRIGGER_OFF_REFERENCE"
+    ],
+    "trigger_offset_sec": -9.806,
+    "runtime_sec": 22.826
+  },
+  {
+    "event": "GW231014_040532",
+    "search_mode": "blind",
+    "cache_key": "c499d88e0c4fd63c725f3536fffae7337d2e8dbd9ff6f46d4dc146e50bc4c9e5",
+    "reference_gps": 1381291551.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.26,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.034,
+    "runtime_sec": 20.623
+  },
+  {
+    "event": "GW231018_233037",
+    "search_mode": "blind",
+    "cache_key": "95a142295b5052f95f1b7ae3d54025b100a79025e00005ad022bb9c10de624f7",
+    "reference_gps": 1381707055.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.99 < threshold 8.00",
+    "coherent_snr": 7.99,
+    "mc_det_est": 10.09,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1381707055.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1381707055.0,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.042,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.821,
+        "L1": 6.477
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 26.852
+  },
+  {
+    "event": "GW231020_142947",
+    "search_mode": "blind",
+    "cache_key": "870b1b2d327390d3377229ee93af84f17caafba1040a94bf6dcc3ffef0d4a616",
+    "reference_gps": 1381847405.6,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.15,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.003,
+    "runtime_sec": 26.864
+  },
+  {
+    "event": "GW231024_023603",
+    "search_mode": "blind",
+    "cache_key": "f5cf1d84d1094db8e362b2241f793f0dc848ba1d0655e946deb1169bfbc8e1ee",
+    "reference_gps": 1382150181.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "SUSPECT_ARTIFACT",
+    "reason": "Coherent SNR 622.4 > ceiling 60.0 (likely non-Gaussian artifact / pipeline saturation)",
+    "coherent_snr": 622.37,
+    "mc_det_est": 24.13,
+    "dl_ml_raw_mpc": 2.38,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1382150181.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1382150181.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.563,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 622.366,
+        "L1": 2.876
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 23.728
+  },
+  {
+    "event": "GW231025_142306",
+    "search_mode": "blind",
+    "cache_key": "2e84113515feb5d6c2f5c8b89a2b99dff8efd2fb1f209dca4d2f9349ad06c719",
+    "reference_gps": 1382279004.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "GLITCH_CONTAMINATED",
+    "reason": "H1 glitch (SNR2_share=100.0%, chi2_r=10255.16, kurt=63.7)",
+    "coherent_snr": 368.25,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1382279004.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1382279004.1,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.65,
+      "chi2_per_detector": {
+        "H1": 10255.156,
+        "L1": 1.194
+      },
+      "pk_snr_per_detector": {
+        "H1": 368.248,
+        "L1": 2.168
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 23.042
+  },
+  {
+    "event": "GW231026_130704",
+    "search_mode": "blind",
+    "cache_key": "128109a9258e012f963d1f66adc5e621543adc77c2ea7688b320ceb8ef051218",
+    "reference_gps": 1382360842.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.69 < threshold 8.00",
+    "coherent_snr": 7.69,
+    "mc_det_est": 41.23,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1382360842.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1382360842.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.048,
+      "chi2_per_detector": {
+        "H1": 1.173,
+        "L1": 0.08
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.428,
+        "L1": 5.461
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.182
+  },
+  {
+    "event": "GW231028_153006",
+    "search_mode": "blind",
+    "cache_key": "44893d1114c65c0f9ab5484f141a28501e06c36258f24c77f9da2eeb1fe9b1db",
+    "reference_gps": 1382542224.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 20.26,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.102,
+    "runtime_sec": 17.342
+  },
+  {
+    "event": "GW231102_052214",
+    "search_mode": "blind",
+    "cache_key": "8c3874ee590edbfc3c956c89f2a94503df8c9368b2dff38519d5e9ae346652dd",
+    "reference_gps": 1382937752.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.29 < threshold 8.00",
+    "coherent_snr": 7.29,
+    "mc_det_est": 28.0,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1382937752.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1382937752.4,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.005,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.39,
+        "L1": 5.037
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 23.421
+  },
+  {
+    "event": "GW231102_071736",
+    "search_mode": "blind",
+    "cache_key": "17cc43df67bed34082d76836f5cab30eae9d822e4606b283da3c5155e1f56c3f",
+    "reference_gps": 1382944674.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 14.77,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.061,
+    "runtime_sec": 17.265
+  },
+  {
+    "event": "GW231102_232433",
+    "search_mode": "blind",
+    "cache_key": "3a589866a9be6687cf22986eb51e91e234201d26e6c3d9c6d6a500528d7e7dd4",
+    "reference_gps": 1383002691.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 6.93 < threshold 8.00",
+    "coherent_snr": 6.93,
+    "mc_det_est": 70.45,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1383002691.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1383002691.5,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.026,
+      "chi2_per_detector": {
+        "H1": 1.569,
+        "L1": 1.391
+      },
+      "pk_snr_per_detector": {
+        "H1": 4.508,
+        "L1": 5.317
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.359
+  },
+  {
+    "event": "GW231104_133418",
+    "search_mode": "blind",
+    "cache_key": "0383a55e669743ea4329c74f8a96ee126738d06318abac7b68e7f4be79e388e4",
+    "reference_gps": 1383140076.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.22,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.023,
+    "runtime_sec": 31.132
+  },
+  {
+    "event": "GW231108_125142",
+    "search_mode": "blind",
+    "cache_key": "e11d7da6e1a60c9e894e353d48246e80c1a1a995595f5083d55ac912238c2ab1",
+    "reference_gps": 1383483120.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.44,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.025,
+    "runtime_sec": 20.412
+  },
+  {
+    "event": "GW231110_040320",
+    "search_mode": "blind",
+    "cache_key": "abd1068f9a6494dc2a7601a071e2455f68f5e552c52d4db090751103e756a8d9",
+    "reference_gps": 1383624218.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.92,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.029,
+    "runtime_sec": 23.591
+  },
+  {
+    "event": "GW231113_062050",
+    "search_mode": "blind",
+    "cache_key": "b3ec7072c174012490c8ab6f70e95238cf9f15eac47d25ba1d10e57a5095943b",
+    "reference_gps": 1383891668.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.50 < threshold 8.00",
+    "coherent_snr": 7.5,
+    "mc_det_est": 67.35,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1383891668.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1383891668.9,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.023,
+      "chi2_per_detector": {
+        "H1": 0.834,
+        "L1": 0.41
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.881,
+        "L1": 4.676
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.511
+  },
+  {
+    "event": "GW231113_112825",
+    "search_mode": "blind",
+    "cache_key": "cba4c898e5f54f7e7ee9ad35c31ddabd2239eab8557c08aa1cd66725f79acde6",
+    "reference_gps": 1383910123.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.24,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "TRIGGER_OFF_REFERENCE"
+    ],
+    "trigger_offset_sec": 6.389,
+    "runtime_sec": 20.386
+  },
+  {
+    "event": "GW231113_122623",
+    "search_mode": "blind",
+    "cache_key": "e34d4c58432babfdc1b4324ff5bbec3cbe90e39681da8fb21c46c00adccf9f2e",
+    "reference_gps": 1383913601.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.17,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.041,
+    "runtime_sec": 17.346
+  },
+  {
+    "event": "GW231113_150041",
+    "search_mode": "blind",
+    "cache_key": "4ec8c1891245d4624472f0aa2ccf91b5e0da57f1279fc7f0cb8a78a1f12c734a",
+    "reference_gps": 1383922859.4,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.23,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.012,
+    "runtime_sec": 23.413
+  },
+  {
+    "event": "GW231113_200417",
+    "search_mode": "blind",
+    "cache_key": "2159ed51cbad9056c94f284bb920c738bc4d26474586adc890abebf1d42c3d4b",
+    "reference_gps": 1383941075.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.23,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.019,
+    "runtime_sec": 31.331
+  },
+  {
+    "event": "GW231114_043211",
+    "search_mode": "blind",
+    "cache_key": "c68b56351563071f791eaca73abe0dcf1c9a055a48708396f37b0648c3a0c5d4",
+    "reference_gps": 1383971549.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.6,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.056,
+    "runtime_sec": 21.888
+  },
+  {
+    "event": "GW231118_005626",
+    "search_mode": "blind",
+    "cache_key": "0a1f351c72036d7d31cb57810ae499f71f5e54d42cb7c824decbcaaa7cde6440",
+    "reference_gps": 1384304204.8,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.2,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.055,
+    "runtime_sec": 20.633
+  },
+  {
+    "event": "GW231118_071402",
+    "search_mode": "blind",
+    "cache_key": "caad2c4245ee64d6116e9a6e58ab570350fe6e2b4d183499f48029d07dbfa0fd",
+    "reference_gps": 1384326860.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.95,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.024,
+    "runtime_sec": 16.392
+  },
+  {
+    "event": "GW231118_090602",
+    "search_mode": "blind",
+    "cache_key": "8855dd9bb27b90787c82c224e62f2ca8f48d81733280ee64647b9cbd921ac072",
+    "reference_gps": 1384333580.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.63,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.025,
+    "runtime_sec": 22.483
+  },
+  {
+    "event": "GW231119_075248",
+    "search_mode": "blind",
+    "cache_key": "70cdf11d072310f5f6c1175174055daf30829a99b923ecf8fd231a884cb8c1ea",
+    "reference_gps": 1384415586.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.01,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.02,
+    "runtime_sec": 23.359
+  },
+  {
+    "event": "GW231120_022103",
+    "search_mode": "blind",
+    "cache_key": "da6c22c175387aabe87b11f38208ae2ab71c410051b98e57068fc6b3520af690",
+    "reference_gps": 1384482081.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.58,
+    "quality_flags": [
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 0.015,
+    "runtime_sec": 31.713
+  },
+  {
+    "event": "GW231123_135430",
+    "search_mode": "blind",
+    "cache_key": "bbc71cccdfd45f275960d61c7f3caa24c1a8069e5a80c6c4344b1af3ccdd30b1",
+    "reference_gps": 1384782888.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 17.33,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH"
+    ],
+    "trigger_offset_sec": -0.106,
+    "runtime_sec": 23.174
+  },
+  {
+    "event": "GW231126_010928",
+    "search_mode": "blind",
+    "cache_key": "284a91cefd8a1030a87839ebc57993b77d02011c1222ec072df085d8bfe3e717",
+    "reference_gps": 1384996186.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.47,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.021,
+    "runtime_sec": 17.195
+  },
+  {
+    "event": "GW231127_061546",
+    "search_mode": "blind",
+    "cache_key": "e17bc1fbe6fa9b1e0ba194dac4f37f10778c828107989af80505e7e542590dd6",
+    "reference_gps": 1385100964.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "SUSPECT_ARTIFACT",
+    "reason": "Coherent SNR 1437.9 > ceiling 60.0 (likely non-Gaussian artifact / pipeline saturation)",
+    "coherent_snr": 1437.86,
+    "mc_det_est": 122.16,
+    "dl_ml_raw_mpc": 1.88,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1385100964.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1385100964.5,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 7.112,
+      "chi2_per_detector": {
+        "H1": 1.0,
+        "L1": 1.0
+      },
+      "pk_snr_per_detector": {
+        "H1": 1437.863,
+        "L1": 2.051
+      },
+      "blind_time_recovered": false
+    },
+    "runtime_sec": 22.847
+  },
+  {
+    "event": "GW231127_165300",
+    "search_mode": "blind",
+    "cache_key": "b3f85d54b93427ddefffc6dcb69252af6e99303606959153f645c1954dfec9f6",
+    "reference_gps": 1385139198.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.03,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.017,
+    "runtime_sec": 17.2
+  },
+  {
+    "event": "GW231129_081745",
+    "search_mode": "blind",
+    "cache_key": "c389672c84d01ada45a98884ceef6727dfaa8ce898294468418321947a34b384",
+    "reference_gps": 1385281083.6,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.88,
+    "quality_flags": [
+      "TRIGGER_OFF_REFERENCE"
+    ],
+    "trigger_offset_sec": 1.619,
+    "runtime_sec": 22.956
+  },
+  {
+    "event": "GW231204_090648",
+    "search_mode": "blind",
+    "cache_key": "6360012109644906431b20c0b6c12721048b6344c2e43a529597a43acd669e65",
+    "reference_gps": 1385716026.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.7,
+    "quality_flags": [
+      "BOUNDARY_HIT_MC_HIGH",
+      "ALPHA_FAR_FROM_UNITY_GR",
+      "ALPHA_FAR_FROM_UNITY_ZETA"
+    ],
+    "trigger_offset_sec": 0.012,
+    "runtime_sec": 19.466
+  },
+  {
+    "event": "GW231206_010629",
+    "search_mode": "blind",
+    "cache_key": "4f8b96ed719e0614c7c72a6342e3e2d9b4ae106e710d372bec2781332b0dbc0c",
+    "reference_gps": 1385860007.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.55 < threshold 8.00",
+    "coherent_snr": 7.55,
+    "mc_det_est": 104.63,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1385860007.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1385860007.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": -0.047,
+      "chi2_per_detector": {
+        "H1": 0.441,
+        "L1": 0.439
+      },
+      "pk_snr_per_detector": {
+        "H1": 6.426,
+        "L1": 4.018
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 17.127
+  },
+  {
+    "event": "GW231206_233134",
+    "search_mode": "blind",
+    "cache_key": "3569fdadf55d12a8a283a75d5851b3007eee74db582d434d613f27e89366a6e3",
+    "reference_gps": 1385940712.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 11.07,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.027,
+    "runtime_sec": 23.72
+  },
+  {
+    "event": "GW231206_233901",
+    "search_mode": "blind",
+    "cache_key": "49bab1c7b3fba6c2e7753effbf5897df6f2a00995f4699a0542382d37239025b",
+    "reference_gps": 1385941159.5,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 20.78,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.001,
+    "runtime_sec": 23.42
+  },
+  {
+    "event": "GW231213_111417",
+    "search_mode": "blind",
+    "cache_key": "99e4d7327783154124b9f2e6245c2120fa1779d83123183e63990906f5c4e665",
+    "reference_gps": 1386501275.9,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 10.07,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.02,
+    "runtime_sec": 21.655
+  },
+  {
+    "event": "GW231220_173406",
+    "search_mode": "blind",
+    "cache_key": "1a7f9f1cf64c205733190eec1df122faf9fade37389281bfa5f768df098ca9d6",
+    "reference_gps": 1387128864.2,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "LOW_SNR",
+    "reason": "Coherent network SNR 7.72 < threshold 8.00",
+    "coherent_snr": 7.72,
+    "mc_det_est": 55.56,
+    "search": {
+      "mode": "blind",
+      "prior_source": "window_center_blind",
+      "search_center_gps": 1387128864.0,
+      "search_radius_s": 13.5,
+      "reference_gps": 1387128864.2,
+      "reference_source": "manifest_event_gps",
+      "trigger_offset_sec": 0.026,
+      "chi2_per_detector": {
+        "H1": 0.366,
+        "L1": 2.303
+      },
+      "pk_snr_per_detector": {
+        "H1": 5.842,
+        "L1": 5.056
+      },
+      "blind_time_recovered": true
+    },
+    "runtime_sec": 16.943
+  },
+  {
+    "event": "GW231221_135041",
+    "search_mode": "blind",
+    "cache_key": "7e98dc265b59f63aac513df5016e0206085a003a52ab0abbd0155cb81f86255a",
+    "reference_gps": 1387201859.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.35,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.002,
+    "runtime_sec": 23.262
+  },
+  {
+    "event": "GW231223_032836",
+    "search_mode": "blind",
+    "cache_key": "e702b002ee15985df03f9621498d4cd7d950446d09b13198587f88e5cce026d4",
+    "reference_gps": 1387337334.1,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.22,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.058,
+    "runtime_sec": 23.417
+  },
+  {
+    "event": "GW231223_075055",
+    "search_mode": "blind",
+    "cache_key": "e3fbf2d4443bc883ea55053b56bdaa571a0ebb33d3a436fac00836677fe570c4",
+    "reference_gps": 1387353073.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.18,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.015,
+    "runtime_sec": 30.926
+  },
+  {
+    "event": "GW231224_024321",
+    "search_mode": "blind",
+    "cache_key": "143b362f5b77d638a052d3a0a6bdc2e621b3e84b812745d3d7f334ddacea0597",
+    "reference_gps": 1387421020.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 12.48,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.042,
+    "runtime_sec": 31.674
+  },
+  {
+    "event": "GW231226_101520",
+    "search_mode": "blind",
+    "cache_key": "fa7bc52640060a0d7673d407e51ab66d03290a22439fa75c9365e4808098c602",
+    "reference_gps": 1387620938.3,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 33.93,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.016,
+    "runtime_sec": 23.258
+  },
+  {
+    "event": "GW231230_170116",
+    "search_mode": "blind",
+    "cache_key": "5127092cb8874de3283d6c9545aa1fc6141c2d380da71b281939f02b7e0a7ab7",
+    "reference_gps": 1387990895.0,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.35,
+    "quality_flags": [],
+    "trigger_offset_sec": -0.008,
+    "runtime_sec": 22.972
+  },
+  {
+    "event": "GW231231_120147",
+    "search_mode": "blind",
+    "cache_key": "a400ca14ff5fb55c7cf7edf04f42076723bbb40e075addecb0e7ced14a7172c7",
+    "reference_gps": 1388059325.6,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 9.0,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.01,
+    "runtime_sec": 23.138
+  },
+  {
+    "event": "GW240107_013215",
+    "search_mode": "blind",
+    "cache_key": "8e8f8659ed30b51b7fa8eb10d627c75fe0bf647b3437700b7bc36f0d370c0942",
+    "reference_gps": 1388626353.7,
+    "reference_source": "manifest_event_gps",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "status": "CLEAN_BBH",
+    "reason": "Passed all multi-detector data-quality, SNR-ceiling and distance-boundary gates",
+    "coherent_snr": 8.9,
+    "quality_flags": [],
+    "trigger_offset_sec": 0.017,
+    "runtime_sec": 17.063
+  }
+]
